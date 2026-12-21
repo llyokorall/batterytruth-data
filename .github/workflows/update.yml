@@ -1,7 +1,7 @@
-name: weekly-update
+name: daily-update
 on:
   schedule:
-    - cron: "17 3 * * 1"
+    - cron: "17 3 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -18,4 +18,4 @@ jobs:
           git config user.name "batterytruth-bot"
           git config user.email "actions@users.noreply.github.com"
           git add -A
-          git diff --cached --quiet || (git commit -m "Weekly data update" && git push)
+          git diff --cached --quiet || (git commit -m "Daily data update" && git push)

@@ -1,0 +1,330 @@
+{
+ "schema": 1,
+ "chips": [],
+ "devices": [
+  {
+   "id": "auto-iphone-17-pro-max",
+   "name": "iPhone 17 Pro Max",
+   "brand": "iPhone",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "apple-a19-pro",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 3988,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2025-09-19",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/IPhone_17_Pro_Max"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-iphone-air",
+   "name": "iPhone Air",
+   "brand": "iPhone",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "apple-a19-pro",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 3149,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2025-09-19",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/IPhone_Air"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-oppo-find-x9",
+   "name": "Oppo Find X9",
+   "brand": "Oppo",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-elite",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": null,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2025-10-16",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oppo_Find_X9"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-pixel-9a",
+   "name": "Pixel 9a",
+   "brand": "Pixel",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "google-tensor-g4",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": null,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2025-04-10",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pixel_9a"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-samsung-galaxy-z-trifold",
+   "name": "Samsung Galaxy Z TriFold",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-elite",
+   "ram_gb": [
+    16
+   ],
+   "battery_mah": null,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2025-12-01",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_TriFold"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-xiaomi-15t",
+   "name": "Xiaomi 15T",
+   "brand": "Xiaomi",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-9400-plus",
+   "ram_gb": [],
+   "battery_mah": 5500,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2025-09-24",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Xiaomi_15T"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-xiaomi-15t-pro",
+   "name": "Xiaomi 15T Pro",
+   "brand": "Xiaomi",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-9400-plus",
+   "ram_gb": [],
+   "battery_mah": 5500,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2025-09-24",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Xiaomi_15T_Pro"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-xiaomi-17",
+   "name": "Xiaomi 17",
+   "brand": "Xiaomi",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-elite",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": null,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2025-09-25",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Xiaomi_17"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-xiaomi-17-pro",
+   "name": "Xiaomi 17 Pro",
+   "brand": "Xiaomi",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-elite",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 6300,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2025-09-25",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Xiaomi_17_Pro"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-xiaomi-17-pro-max",
+   "name": "Xiaomi 17 Pro Max",
+   "brand": "Xiaomi",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-elite",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 6300,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2025-09-25",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Xiaomi_17_Pro_Max"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-infinix-note-60",
+   "name": "Infinix Note 60",
+   "brand": "Infinix",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-7400",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": 6150,
+   "year": 2026,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Infinix_Note_60"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-iphone-18-pro-max",
+   "name": "iPhone 18 Pro Max",
+   "brand": "iPhone",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "apple-a20-pro",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 4056,
+   "year": 2026,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2026-09-18",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/IPhone_18_Pro_Max"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  }
+ ]
+}

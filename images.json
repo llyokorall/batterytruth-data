@@ -1,0 +1,179 @@
+{
+ "schema": 1,
+ "chips": [],
+ "devices": [],
+ "images": {
+  "apple-iphone-15-pro": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_15_Pro_Vector.svg/500px-IPhone_15_Pro_Vector.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "Rafael Fernandez",
+   "page": "https://en.wikipedia.org/wiki/IPhone_15_Pro",
+   "file": "https://commons.wikimedia.org/wiki/File:IPhone_15_Pro_Vector.svg"
+  },
+  "apple-iphone-17-pro": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_17_Pro_Vector.svg/500px-IPhone_17_Pro_Vector.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "Rafael Fernandez",
+   "page": "https://en.wikipedia.org/wiki/IPhone_17_Pro",
+   "file": "https://commons.wikimedia.org/wiki/File:IPhone_17_Pro_Vector.svg"
+  },
+  "apple-iphone-18-pro": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/IPhone_18_Pro_Vector.svg/500px-IPhone_18_Pro_Vector.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "Rafael Fernandez",
+   "page": "https://en.wikipedia.org/wiki/IPhone_18_Pro",
+   "file": "https://commons.wikimedia.org/wiki/File:IPhone_18_Pro_Vector.svg"
+  },
+  "google-pixel-9-pro-fold": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Google_Pixel_9_Pro_Fold_%28Porcelain%29_unfolded.svg/500px-Google_Pixel_9_Pro_Fold_%28Porcelain%29_unfolded.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "Mliu92",
+   "page": "https://en.wikipedia.org/wiki/Pixel_9_Pro_Fold",
+   "file": "https://commons.wikimedia.org/wiki/File:Google_Pixel_9_Pro_Fold_(Porcelain)_unfolded.svg"
+  },
+  "google-pixel-10-pro-fold": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Pixel_10_Pro_Fold_inside_%28Moonstone%29.svg/500px-Pixel_10_Pro_Fold_inside_%28Moonstone%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "Mliu92",
+   "page": "https://en.wikipedia.org/wiki/Pixel_10_Pro_Fold",
+   "file": "https://commons.wikimedia.org/wiki/File:Pixel_10_Pro_Fold_inside_(Moonstone).svg"
+  },
+  "google-pixel-tablet": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Pixel_Tablet_front.svg/500px-Pixel_Tablet_front.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC0",
+   "author": "EnSingHemm",
+   "page": "https://en.wikipedia.org/wiki/Pixel_Tablet",
+   "file": "https://commons.wikimedia.org/wiki/File:Pixel_Tablet_front.svg"
+  },
+  "xiaomi-15-ultra": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Xiaomi_15_Ultra_001.jpg/500px-Xiaomi_15_Ultra_001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "毕明明",
+   "page": "https://en.wikipedia.org/wiki/Xiaomi_15",
+   "file": "https://commons.wikimedia.org/wiki/File:Xiaomi_15_Ultra_001.jpg"
+  },
+  "oppo-find-x7-ultra": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Oppo_Find_X7_Ultra.jpg/500px-Oppo_Find_X7_Ultra.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "HundenvonPenang",
+   "page": "https://en.wikipedia.org/wiki/Oppo_Find_X7",
+   "file": "https://commons.wikimedia.org/wiki/File:Oppo_Find_X7_Ultra.jpg"
+  },
+  "oneplus-13": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/OnePlus_13_back.jpg/500px-OnePlus_13_back.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "Maksdroider",
+   "page": "https://en.wikipedia.org/wiki/OnePlus_13",
+   "file": "https://commons.wikimedia.org/wiki/File:OnePlus_13_back.jpg"
+  },
+  "nothing-phone-2": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Nothing_phone_%282%29_%28Booredatwork.com%29_013.png/500px-Nothing_phone_%282%29_%28Booredatwork.com%29_013.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY 3.0",
+   "author": "Booredatwork.com",
+   "page": "https://en.wikipedia.org/wiki/Nothing_Phone_2",
+   "file": "https://commons.wikimedia.org/wiki/File:Nothing_phone_(2)_(Booredatwork.com)_013.png"
+  },
+  "nothing-phone-2a": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Nothing-Design-Event-Tokyo-2024-07-05_018.jpg/500px-Nothing-Design-Event-Tokyo-2024-07-05_018.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY 4.0",
+   "author": "RuinDig/Yuki Uchida",
+   "page": "https://en.wikipedia.org/wiki/Nothing_Phone_2a/2a_Plus",
+   "file": "https://commons.wikimedia.org/wiki/File:Nothing-Design-Event-Tokyo-2024-07-05_018.jpg"
+  },
+  "samsung-galaxy-s24": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/500px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "C.Stadler/Bwag",
+   "page": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S24",
+   "file": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24,_Sperrbildschirm.JPG"
+  },
+  "samsung-galaxy-s24-ultra": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG/500px-Samsung_Galaxy_S24%2C_Sperrbildschirm.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "C.Stadler/Bwag",
+   "page": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S24",
+   "file": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_S24,_Sperrbildschirm.JPG"
+  },
+  "samsung-galaxy-s25": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_%282160p_50fps_VP9-96kbit_AAC%29-00.00.07.100.png/500px-%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_%282160p_50fps_VP9-96kbit_AAC%29-00.00.07.100.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY 3.0",
+   "author": "可恩Ke En",
+   "page": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S25",
+   "file": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.00.07.100.png"
+  },
+  "samsung-galaxy-s25-ultra": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_%282160p_50fps_VP9-96kbit_AAC%29-00.00.07.100.png/500px-%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_%282160p_50fps_VP9-96kbit_AAC%29-00.00.07.100.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY 3.0",
+   "author": "可恩Ke En",
+   "page": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S25",
+   "file": "https://commons.wikimedia.org/wiki/File:%E7%AC%AC%E4%B8%80%E6%89%8B%EF%BC%81Samsung_Galaxy_S25%E7%B3%BB%E5%88%97%E6%8B%BF%E5%88%B0%E4%BA%86%EF%BC%9A5%E4%B8%AA%E5%8D%87%E7%BA%A7%EF%BC%81S_Pen%E4%B8%8D%E6%94%AF%E6%8C%81%E8%93%9D%E7%89%99%E4%BA%86%EF%BC%9F_(2160p_50fps_VP9-96kbit_AAC)-00.00.07.100.png"
+  },
+  "samsung-galaxy-s26": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/20260227_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_S26_%EC%8B%9C%EB%A6%AC%EC%A6%88.jpg/500px-20260227_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_S26_%EC%8B%9C%EB%A6%AC%EC%A6%88.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC0",
+   "author": "Striker9498",
+   "page": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S26",
+   "file": "https://commons.wikimedia.org/wiki/File:20260227_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_S26_%EC%8B%9C%EB%A6%AC%EC%A6%88.jpg"
+  },
+  "samsung-galaxy-s26-ultra": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/20260227_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_S26_%EC%8B%9C%EB%A6%AC%EC%A6%88.jpg/500px-20260227_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_S26_%EC%8B%9C%EB%A6%AC%EC%A6%88.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC0",
+   "author": "Striker9498",
+   "page": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S26",
+   "file": "https://commons.wikimedia.org/wiki/File:20260227_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_S26_%EC%8B%9C%EB%A6%AC%EC%A6%88.jpg"
+  },
+  "samsung-galaxy-z-fold6": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Samsung_Galaxy_Z_Fold6.png/500px-Samsung_Galaxy_Z_Fold6.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "Mandy Harper",
+   "page": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Fold_6",
+   "file": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Z_Fold6.png"
+  },
+  "samsung-galaxy-a56-5g": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Samsung_Galaxy_A56_5G_2025.jpg/500px-Samsung_Galaxy_A56_5G_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "Captainmorlypogi1959",
+   "page": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A56_5G",
+   "file": "https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_A56_5G_2025.jpg"
+  },
+  "samsung-galaxy-tab-s11-ultra": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Imgi-17-samsung-galaxy-tab-s11-ultra-galaxy-ai-scaled.webp/500px-Imgi-17-samsung-galaxy-tab-s11-ultra-galaxy-ai-scaled.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC0",
+   "author": "Samsung",
+   "page": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S11",
+   "file": "https://commons.wikimedia.org/wiki/File:Imgi-17-samsung-galaxy-tab-s11-ultra-galaxy-ai-scaled.webp"
+  }
+ },
+ "none": {
+  "apple-iphone-16": "2026-12-21",
+  "apple-iphone-16-pro-max": "2026-12-21",
+  "apple-ipad-pro-11-m4": "2026-12-21",
+  "google-pixel-8-pro": "2026-12-21",
+  "google-pixel-9-pro": "2026-12-21",
+  "google-pixel-10-pro": "2026-12-21",
+  "google-pixel-11-pro": "2026-12-21",
+  "redmi-note-14-pro-plus-5g": "2026-12-21",
+  "xiaomi-pad-7": "2026-12-21",
+  "oppo-find-x8-pro": "2026-12-21",
+  "vivo-x200-pro": "2026-12-21",
+  "vivo-x100-pro": "2026-12-21",
+  "oneplus-12": "2026-12-21",
+  "honor-magic7-pro": "2026-12-21",
+  "honor-magic6-pro": "2026-12-21",
+  "motorola-edge-2024": "2026-12-21",
+  "motorola-edge-2025": "2026-12-21",
+  "motorola-razr-2024": "2026-12-21",
+  "motorola-razr-plus-2025": "2026-12-21",
+  "nothing-phone-3": "2026-12-21",
+  "realme-gt-6": "2026-12-21",
+  "realme-gt-7-pro": "2026-12-21",
+  "lenovo-legion-tab-tb320fc": "2026-12-21",
+  "lenovo-legion-tab-8-8-gen3": "2026-12-21",
+  "lenovo-tab-p12": "2026-12-21",
+  "samsung-galaxy-z-flip6": "2026-12-21",
+  "samsung-galaxy-z-fold7": "2026-12-21",
+  "samsung-galaxy-z-flip7": "2026-12-21",
+  "xiaomi-18-pro": "2026-12-21",
+  "xiaomi-18-pro-max": "2026-12-21"
+ }
+}

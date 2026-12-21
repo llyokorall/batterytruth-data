@@ -1,5 +1,5 @@
 {
- "note": "Máy mới thấy trên Wikipedia nhưng chưa có trong danh sách. Cần kiểm nguồn chính thức rồi thêm vào data/parts.",
+ "note": "Máy mới thấy trên Wikipedia nhưng chưa có trong danh sách.",
  "updated": "2026-12-21",
  "items": [
   {
@@ -63,16 +63,6 @@
    "url": "https://en.wikipedia.org/wiki/IPhone_16e"
   },
   {
-   "title": "IPhone 17 Pro Max",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/IPhone_17_Pro_Max"
-  },
-  {
-   "title": "IPhone Air",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/IPhone_Air"
-  },
-  {
    "title": "Moto G (2026)",
    "category": "Mobile phones introduced in 2025",
    "url": "https://en.wikipedia.org/wiki/Moto_G_%282026%29"
@@ -98,19 +88,9 @@
    "url": "https://en.wikipedia.org/wiki/Oppo_A5_%282025%29"
   },
   {
-   "title": "Oppo Find X9",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Oppo_Find_X9"
-  },
-  {
    "title": "Oppo Reno14",
    "category": "Mobile phones introduced in 2025",
    "url": "https://en.wikipedia.org/wiki/Oppo_Reno14"
-  },
-  {
-   "title": "Pixel 9a",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Pixel_9a"
   },
   {
    "title": "Pixel 10 Pro XL",
@@ -173,11 +153,6 @@
    "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A36_5G"
   },
   {
-   "title": "Samsung Galaxy Z TriFold",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_TriFold"
-  },
-  {
    "title": "Sony Xperia 1 VII",
    "category": "Mobile phones introduced in 2025",
    "url": "https://en.wikipedia.org/wiki/Sony_Xperia_1_VII"
@@ -223,36 +198,6 @@
    "url": "https://en.wikipedia.org/wiki/Vivo_Y400"
   },
   {
-   "title": "Xiaomi 15T",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Xiaomi_15T"
-  },
-  {
-   "title": "Xiaomi 15T Pro",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Xiaomi_15T_Pro"
-  },
-  {
-   "title": "Xiaomi 17",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Xiaomi_17"
-  },
-  {
-   "title": "Xiaomi 17 Max",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Xiaomi_17_Max"
-  },
-  {
-   "title": "Xiaomi 17 Pro",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Xiaomi_17_Pro"
-  },
-  {
-   "title": "Xiaomi 17 Pro Max",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Xiaomi_17_Pro_Max"
-  },
-  {
    "title": "Zinwa Q25",
    "category": "Mobile phones introduced in 2025",
    "url": "https://en.wikipedia.org/wiki/Zinwa_Q25"
@@ -273,24 +218,9 @@
    "url": "https://en.wikipedia.org/wiki/Honor_Magic8_Lite"
   },
   {
-   "title": "Infinix Note 60",
-   "category": "Mobile phones introduced in 2026",
-   "url": "https://en.wikipedia.org/wiki/Infinix_Note_60"
-  },
-  {
-   "title": "Infinix Note 60 Pro",
-   "category": "Mobile phones introduced in 2026",
-   "url": "https://en.wikipedia.org/wiki/Infinix_Note_60_Pro"
-  },
-  {
    "title": "IPhone 17e",
    "category": "Mobile phones introduced in 2026",
    "url": "https://en.wikipedia.org/wiki/IPhone_17e"
-  },
-  {
-   "title": "IPhone 18 Pro Max",
-   "category": "Mobile phones introduced in 2026",
-   "url": "https://en.wikipedia.org/wiki/IPhone_18_Pro_Max"
   },
   {
    "title": "IPhone Duo",
@@ -431,16 +361,6 @@
    "title": "Vivo Y31d",
    "category": "Mobile phones introduced in 2026",
    "url": "https://en.wikipedia.org/wiki/Vivo_Y31d"
-  },
-  {
-   "title": "Xiaomi 17T",
-   "category": "Mobile phones introduced in 2026",
-   "url": "https://en.wikipedia.org/wiki/Xiaomi_17T"
-  },
-  {
-   "title": "Xiaomi 17T Pro",
-   "category": "Mobile phones introduced in 2026",
-   "url": "https://en.wikipedia.org/wiki/Xiaomi_17T_Pro"
   },
   {
    "title": "Xiaomi 18 Fold",
