@@ -132,7 +132,11 @@ if todo:
         for dv in todo:
             nm = dv["name"].replace(" (rumored)", ""); t = redir.get(redir.get(nm, nm), redir.get(nm, nm))
             pg = pages.get(t)
-            if pg and pg.get("pageimage") and pg.get("thumbnail"): files[dv["id"]] = (pg["pageimage"], pg["thumbnail"]["source"], pg["title"])
+            if pg and pg.get("pageimage") and pg.get("thumbnail"): 
+                th = pg["thumbnail"]
+                # chỉ nhận ảnh dọc/vuông (một máy), đúng bài của chính máy đó (không dùng ảnh chung cả dòng/ảnh nhiều máy)
+                if th.get("width", 1) <= th.get("height", 1) * 1.05 and norm(pg["title"]) == norm(nm):
+                    files[dv["id"]] = (pg["pageimage"], th["source"], pg["title"])
         if files:
             ii = wiki({"action": "query", "titles": "|".join("File:" + f for f, _, _ in files.values()), "prop": "imageinfo",
                        "iiprop": "extmetadata|url", "iiextmetadatafilter": "LicenseShortName|Artist|Credit"})["query"]
