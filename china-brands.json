@@ -1,0 +1,468 @@
+{
+ "schema": 1,
+ "chips": [
+  {
+   "id": "snapdragon-8-elite",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 8 Elite",
+   "soc_models": [
+    "SM8750",
+    "SM8750-3-AB"
+   ],
+   "process_nm": 3,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 4.32,
+     "cls": "prime"
+    },
+    {
+     "count": 6,
+     "ghz": 3.53,
+     "cls": "perf"
+    }
+   ],
+   "gpu": "Adreno 830",
+   "year": 2024,
+   "notes": "Cores/clocks theo product brief SM8750-3-AB (4.32 GHz, 2 Prime + 5 Performance). Trang san pham Qualcomm noi them ban toi 4.47 GHz va ban 7 nhan; so nhan Performance cua ban 4.47 GHz khong duoc trang chinh thuc ghi. Ten GPU 'Adreno 830' lay tu trang spec chinh thuc Honor Magic7 Pro (Qualcomm chi ghi 'Adreno'). | 21/12/2026: thống nhất 2x4.32+6x3.53 (cấu hình ra mắt); brief SM8750-3-AB còn ghi bản 7 nhân (5 perf).",
+   "sources": [
+    "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Snapdragon-8-Elite-SM8750-3-AB-Product-Brief.pdf",
+    "https://www.qualcomm.com/products/mobile/snapdragon/smartphones/snapdragon-8-series-mobile-platforms/snapdragon-8-elite-mobile-platform",
+    "https://www.qualcomm.com/news/releases/2024/10/qualcomm-unveils-snapdragon-8-elite-with-the-world-s-fastest-mob",
+    "https://www.honor.com/global/phones/honor-magic7-pro/spec/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "snapdragon-8-gen-3",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 8 Gen 3",
+   "soc_models": [
+    "SM8650",
+    "SM8650-AB"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.3,
+     "cls": "prime"
+    },
+    {
+     "count": 5,
+     "ghz": 3.2,
+     "cls": "perf"
+    },
+    {
+     "count": 2,
+     "ghz": 2.3,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 750",
+   "year": 2023,
+   "notes": "Product brief goc (Snapdragon Summit 2023) ghi prime 3.3 GHz (Cortex-X4); trang san pham hien tai ghi toi 3.4 GHz. Ten GPU 'Adreno 750' lay tu trang spec chinh thuc Honor Magic 6 Pro.",
+   "sources": [
+    "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/images/company/news-media/media-center/press-kits/snapdragon-summit-2023/documents/Snapdragon8Gen3_%20ProductBrief.pdf",
+    "https://www.qualcomm.com/products/mobile/snapdragon/smartphones/snapdragon-8-series-mobile-platforms/snapdragon-8-gen-3-mobile-platform",
+    "https://www.honor.com/global/phones/honor-magic6-pro/spec/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "snapdragon-7s-gen-3",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 7s Gen 3",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 2.5,
+     "cls": "prime"
+    }
+   ],
+   "gpu": "Adreno",
+   "year": 2024,
+   "notes": "Trang Qualcomm chi ghi 'up to 2.5 GHz', 4 nm, GPU 'Adreno' (khong ro model), khong ghi so nhan va cum nhan; de trong phan con lai thay vi doan. Xiaomi India ghi 8 nhan Cortex-A720 2.5 GHz (khong khop kien truc thuc, khong dung).",
+   "sources": [
+    "https://www.qualcomm.com/products/mobile/snapdragon/smartphones/snapdragon-7-series-mobile-platforms/snapdragon-7s-gen-3-mobile-platform",
+    "https://www.mi.com/global/product/redmi-note-14-pro-plus-5g/specs/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "snapdragon-7-plus-gen-3",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 7+ Gen 3",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 2.8,
+     "cls": "prime"
+    }
+   ],
+   "gpu": null,
+   "year": 2024,
+   "notes": "Trang Qualcomm chi ghi 'up to 2.8 GHz' va GPU 'Adreno' (khong ro model), khong ghi so nhan/cum nhan; 4 nm theo trang Xiaomi Pad 7. De trong phan con lai vi chua co nguon chinh thuc.",
+   "sources": [
+    "https://www.qualcomm.com/products/mobile/snapdragon/smartphones/snapdragon-7-series-mobile-platforms/snapdragon-7-plus-gen-3-mobile-platform",
+    "https://www.mi.com/global/product/xiaomi-pad-7/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "dimensity-9400",
+   "vendor": "MediaTek",
+   "name": "Dimensity 9400",
+   "soc_models": [],
+   "process_nm": 3,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.62,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": null,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": null,
+     "cls": "perf"
+    }
+   ],
+   "gpu": "Arm Immortalis-G925 MC12",
+   "year": 2024,
+   "notes": "1x Cortex-X925, 3x Cortex-X4, 4x Cortex-A720. MediaTek chi ghi xung nhip cua nhan X925; xung nhip X4/A720 de null.",
+   "sources": [
+    "https://www.mediatek.com/products/smartphones-2/mediatek-dimensity-9400"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "dimensity-9300",
+   "vendor": "MediaTek",
+   "name": "Dimensity 9300",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 4,
+     "ghz": 3.25,
+     "cls": "prime"
+    },
+    {
+     "count": 4,
+     "ghz": 2.0,
+     "cls": "perf"
+    }
+   ],
+   "gpu": "Arm Immortalis-G720 MC12",
+   "year": 2023,
+   "notes": "4x Cortex-X4 (toi 3.25 GHz) + 4x Cortex-A720 (toi 2.0 GHz), TSMC 4 nm the he thu 3.",
+   "sources": [
+    "https://www.mediatek.com/products/smartphones-2/mediatek-dimensity-9300"
+   ],
+   "checked": "2026-12-21"
+  }
+ ],
+ "devices": [
+  {
+   "id": "xiaomi-15-ultra",
+   "name": "Xiaomi 15 Ultra",
+   "brand": "Xiaomi",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-elite",
+   "ram_gb": [
+    16
+   ],
+   "battery_mah": 5410,
+   "year": 2025,
+   "launch": {
+    "date": "2025-03-02",
+    "price_usd": null,
+    "price_note": "Khong ban chinh thuc tai My. Trang Xiaomi UK co bang khuyen mai 16GB+512GB = 1299 GBP, 16GB+1TB = 1499 GBP (khong chac day la gia luc ra mat). Pin 5410 mAh la gia tri typical; rated 5270 mAh.",
+    "other": {
+     "currency": "GBP",
+     "amount": 1299,
+     "market": "UK (16GB+512GB, theo trang Xiaomi UK, chua xac nhan la gia ra mat)"
+    }
+   },
+   "sources": [
+    "https://www.mi.com/global/product/xiaomi-15-ultra/specs/",
+    "https://www.mi.com/global/support/faq/details/KA-536389/",
+    "https://www.mi.com/global/event/2025/xiaomi-launch-march-2025"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "redmi-note-14-pro-plus-5g",
+   "name": "Redmi Note 14 Pro+ 5G",
+   "brand": "Xiaomi",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-7s-gen-3",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": 5110,
+   "year": 2025,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Khong ban chinh thuc tai My. Ban global 5110 mAh (typical); ban An Do ghi 6200 mAh. Ngay ra mat global khong thay trong nguon chinh thuc ro rang (FAQ Xiaomi UK ghi 2025-01-16, noi dung chung chung). Gia ban le UK 279 GBP (8GB+256GB, dang giam tu 399) va An Do 28,999 INR (8GB+128GB) la gia dang niem yet, khong chac la gia ra mat. Chi xac nhan duoc RAM 8GB.",
+    "other": null
+   },
+   "sources": [
+    "https://www.mi.com/global/product/redmi-note-14-pro-plus-5g/specs/",
+    "https://www.mi.com/in/product/redmi-note-14-pro-plus-5g/",
+    "https://www.mi.com/uk/product/redmi-note-14-pro-plus-5g/buy/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "xiaomi-pad-7",
+   "name": "Xiaomi Pad 7",
+   "brand": "Xiaomi",
+   "type": "tablet",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-7-plus-gen-3",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": 8850,
+   "year": 2024,
+   "launch": {
+    "date": "2024-10-29",
+    "price_usd": null,
+    "price_note": "Ngay 2024-10-29 la ngay mo ban lan dau tai su kien o Trung Quoc theo FAQ Xiaomi Australia. Khong ban chinh thuc tai My. Cac gia khu vuc mau thuan nhau giua cac trang, khong ghi gia ra mat Trung Quoc (CNY). RAM chi xac nhan 8GB (trang Australia: 8+128, 8+256; trang An Do con ghi 12+256).",
+    "other": null
+   },
+   "sources": [
+    "https://www.mi.com/global/product/xiaomi-pad-7/",
+    "https://www.mi.com/au/product/xiaomi-pad-7/faq/",
+    "https://www.mi.com/in/blog/tablets/xiaomi-pad-7/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oppo-find-x8-pro",
+   "name": "OPPO Find X8 Pro",
+   "brand": "OPPO",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-9400",
+   "ram_gb": [
+    16
+   ],
+   "battery_mah": 5910,
+   "year": 2024,
+   "launch": {
+    "date": "2024-11-21",
+    "price_usd": null,
+    "price_note": "Ngay 2024-11-21 la su kien ra mat toan cau (Bali). Khong ban chinh thuc tai My. Khong tim thay gia Find X8 Pro trong thong cao OPPO; chi co gia Find X8 thuong tai Singapore. Pin 5910 mAh typical (rated 5770 mAh).",
+    "other": null
+   },
+   "sources": [
+    "https://www.oppo.com/en/smartphones/series-find-x/find-x8-pro/specs/",
+    "https://www.oppo.com/en/newsroom/press/find-x8-series-global-launch-globalization/",
+    "https://www.oppo.com/en/newsroom/press/find-x8-series-coloros-15-launch-camera-ai/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oppo-find-x7-ultra",
+   "name": "OPPO Find X7 Ultra",
+   "brand": "OPPO",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-3",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 5000,
+   "year": 2024,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Khong ban chinh thuc tai My. Thong cao OPPO khong ghi ngay/gia trong doan tra ve nen de null. Thong cao chi ghi 'up to 16GB'; 12GB lay tu bai danh gia ben thu ba (can xac nhan).",
+    "other": null
+   },
+   "sources": [
+    "https://www.oppo.com/en/newsroom/press/oppo-find-x7-ultra-hypertone-camera-system/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "vivo-x200-pro",
+   "name": "vivo X200 Pro",
+   "brand": "vivo",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-9400",
+   "ram_gb": [
+    16
+   ],
+   "battery_mah": 6000,
+   "year": 2024,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Khong ban chinh thuc tai My. Ngay ra mat khong co tren trang vivo. Pin 6000 mAh la so quang cao; trang spec ghi rated 5865 mAh. Gia dang ban le An Do 94,999 INR (16GB+512GB) khong phai gia ra mat.",
+    "other": null
+   },
+   "sources": [
+    "https://www.vivo.com/en/products/param/x200-pro",
+    "https://www.vivo.com/in/products/param/x200-pro",
+    "https://www.vivo.com/en/products/x200-pro"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "vivo-x100-pro",
+   "name": "vivo X100 Pro",
+   "brand": "vivo",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-9300",
+   "ram_gb": [
+    16
+   ],
+   "battery_mah": 5400,
+   "year": 2024,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Khong ban chinh thuc tai My. Nam 2024 la nam ban toan cau/An Do, ban Trung Quoc ra truoc (chua xac nhan ngay tu nguon chinh thuc). Pin 5400 mAh = tuong duong 2 cell noi tiep (2700 mAh x2); rated toi thieu 5260 mAh. Khong co gia/ngay ra mat tren trang vivo.",
+    "other": null
+   },
+   "sources": [
+    "https://www.vivo.com/en/products/param/x100pro",
+    "https://www.vivo.com/in/products/param/x100-pro"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oneplus-13",
+   "name": "OnePlus 13",
+   "brand": "OnePlus",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-elite",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 6000,
+   "year": 2025,
+   "launch": {
+    "date": "2025-01-07",
+    "price_usd": null,
+    "price_note": "Ngay 2025-01-07 la thong cao ra mat toan cau cua OnePlus. Gia My luc ra mat chua xac nhan duoc tu nguon chinh thuc (bai cong dong ghi 899 USD, trang My co structured data 749.99 USD la gia hien tai); de null.",
+    "other": null
+   },
+   "sources": [
+    "https://www.oneplus.com/global/13/specs",
+    "https://www.oneplus.com/global/press/press-release/oneplus-launches-new-flagship-series-oneplus-13-and-oneplus-13r"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "oneplus-12",
+   "name": "OnePlus 12",
+   "brand": "OnePlus",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-3",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 5400,
+   "year": 2024,
+   "launch": {
+    "date": "2024-01-23",
+    "price_usd": null,
+    "price_note": "Ngay 2024-01-23 la su kien ra mat toan cau (New Delhi); Trung Quoc ra mat 2023-12-05. Thong cao khong ghi gia My; trang My co structured data 899.99 USD nhung chua xac nhan la gia ra mat nen de null.",
+    "other": null
+   },
+   "sources": [
+    "https://www.oneplus.com/global/12/specs",
+    "https://www.oneplus.com/global/press/press-release/oneplus-unveils-oneplus-12-oneplus-12r-and-oneplus-buds-3-at-smooth-beyond-belief-launch-event"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "honor-magic7-pro",
+   "name": "HONOR Magic7 Pro",
+   "brand": "HONOR",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-elite",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 5850,
+   "year": 2024,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Khong ban chinh thuc tai My. Ngay ra mat va gia khong co trong trang spec/gioi thieu cua HONOR da tra cuu. Pin 5850 mAh typical (rated 5750 mAh). Cau hinh global 12GB+512GB / 16GB+1TB.",
+    "other": null
+   },
+   "sources": [
+    "https://www.honor.com/global/phones/honor-magic7-pro/spec/",
+    "https://www.honor.com/sa-en/news/honor-magic-7-pro-market-first-snapdragon-8-elite-chipset/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "honor-magic6-pro",
+   "name": "HONOR Magic6 Pro",
+   "brand": "HONOR",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-3",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 5600,
+   "year": 2024,
+   "launch": {
+    "date": "2024-02-25",
+    "price_usd": null,
+    "price_note": "Ngay 2024-02-25 la su kien ra mat toan cau tai MWC 2024. Khong ban chinh thuc tai My. Pin 5600 mAh typical (rated 5500 mAh). Cau hinh global 12GB+512GB. Gia chau Au theo trang HONOR Ireland: tu 1,299 EUR.",
+    "other": {
+     "currency": "EUR",
+     "amount": 1299,
+     "market": "Europe (theo trang HONOR Ireland)"
+    }
+   },
+   "sources": [
+    "https://www.honor.com/global/phones/honor-magic6-pro/spec/",
+    "https://www.honor.com/global/news/honor-lobal-launch-event-mwc-2024/",
+    "https://www.honor.com/ie/news/honor-lobal-launch-event-mwc-2024/"
+   ],
+   "checked": "2026-12-21"
+  }
+ ]
+}

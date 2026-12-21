@@ -1,0 +1,635 @@
+{
+ "schema": 1,
+ "chips": [
+  {
+   "id": "snapdragon-8-elite",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 8 Elite",
+   "soc_models": [
+    "SM8750"
+   ],
+   "process_nm": 3,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 4.32,
+     "cls": "prime"
+    },
+    {
+     "count": 6,
+     "ghz": 3.53,
+     "cls": "perf"
+    }
+   ],
+   "gpu": "Adreno 830",
+   "year": 2024,
+   "sources": [
+    "https://www.realme.com/global/newsroom/realme-gt-7-pro-snapdragon-8-elite-chipset"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "snapdragon-8-gen-3",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 8 Gen 3",
+   "soc_models": [
+    "SM8650"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.3,
+     "cls": "prime"
+    },
+    {
+     "count": 5,
+     "ghz": 3.2,
+     "cls": "perf"
+    },
+    {
+     "count": 2,
+     "ghz": 2.3,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 750",
+   "year": 2023,
+   "sources": [
+    "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Tablets/Legion_Tab_8.8_3/Legion_Tab_8.8_3_Spec.html"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "snapdragon-8s-gen-3",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 8s Gen 3",
+   "soc_models": [
+    "SM8635"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.0,
+     "cls": "prime"
+    },
+    {
+     "count": 4,
+     "ghz": 2.8,
+     "cls": "perf"
+    },
+    {
+     "count": 3,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 735",
+   "year": 2024,
+   "sources": [
+    "https://www.motorola.com/us/en/p/phones/razr/razrplus2025/razrplus2025",
+    "https://www.realme.com/global/realme-gt-6/specs"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "snapdragon-8s-gen-4",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 8s Gen 4",
+   "soc_models": [
+    "SM8735"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.21,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 3.01,
+     "cls": "perf"
+    },
+    {
+     "count": 2,
+     "ghz": 2.8,
+     "cls": "perf"
+    },
+    {
+     "count": 2,
+     "ghz": 2.02,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 825",
+   "year": 2025,
+   "sources": [
+    "https://www.qualcomm.com/products/mobile/snapdragon/smartphones/snapdragon-8-series-mobile-platforms/snapdragon-8s-gen-4-mobile-platform",
+    "https://nothing.tech/products/phone-3"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "snapdragon-8-plus-gen-1",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 8+ Gen 1",
+   "soc_models": [
+    "SM8475"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.2,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.5,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 730",
+   "year": 2022,
+   "sources": [
+    "https://checkout-eu.nothing.tech/pages/phone-2",
+    "https://www.notebookcheck.net/Lenovo-Legion-Tab-TB320FC.859772.0.html"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "snapdragon-7s-gen-2",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 7s Gen 2",
+   "soc_models": [
+    "SM7435"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 2.4,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": null,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": null,
+     "cls": "eff"
+    }
+   ],
+   "gpu": null,
+   "year": 2023,
+   "sources": [
+    "https://en-us.support.motorola.com/app/answers/detail/a_id/150962/~/specifications--motorola-edge"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "dimensity-7400",
+   "vendor": "MediaTek",
+   "name": "Dimensity 7400",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 4,
+     "ghz": 2.6,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Mali-G615 MC2",
+   "year": 2025,
+   "sources": [
+    "https://en-us.support.motorola.com/app/answers/detail/a_id/186716/~/specifications---motorola-edge---2025"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "dimensity-7300x",
+   "vendor": "MediaTek",
+   "name": "Dimensity 7300X",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 4,
+     "ghz": 2.5,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Mali-G615 MC2",
+   "year": 2024,
+   "sources": [
+    "https://motorolanews.com/new-motorola-razr-family-2024/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "dimensity-7200-pro",
+   "vendor": "MediaTek",
+   "name": "Dimensity 7200 Pro",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.8,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Mali-G610 MC4",
+   "year": 2023,
+   "sources": [
+    "https://intl.nothing.tech/products/phone-2a"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "dimensity-7050",
+   "vendor": "MediaTek",
+   "name": "Dimensity 7050",
+   "soc_models": [],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.6,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Mali-G68 MC4",
+   "year": 2023,
+   "sources": [
+    "https://psref.lenovo.com/product/Lenovo%20Tablets/Tab_P12"
+   ],
+   "checked": "2026-12-21"
+  }
+ ],
+ "devices": [
+  {
+   "id": "motorola-edge-2024",
+   "name": "Motorola Edge (2024)",
+   "brand": "Motorola",
+   "type": "phone",
+   "models": [
+    "XT2405V"
+   ],
+   "codename": null,
+   "chip": "snapdragon-7s-gen-2",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": 5000,
+   "year": 2024,
+   "launch": {
+    "date": "2024-06-20",
+    "price_usd": 549.99,
+    "price_note": "US launch price; date is US availability date",
+    "other": null
+   },
+   "sources": [
+    "https://en-us.support.motorola.com/app/answers/detail/a_id/150962/~/specifications--motorola-edge",
+    "https://www.motorola.com/us/en/family/edge"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "motorola-edge-2025",
+   "name": "Motorola Edge (2025)",
+   "brand": "Motorola",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-7400",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": 5200,
+   "year": 2025,
+   "launch": {
+    "date": null,
+    "price_usd": 549.99,
+    "price_note": "US launch price per press coverage; official launch date not retrieved",
+    "other": null
+   },
+   "sources": [
+    "https://en-us.support.motorola.com/app/answers/detail/a_id/186716/~/specifications---motorola-edge---2025",
+    "https://motorolanews.com/versatility-redefined-introducing-the-new-motorola-edge-2025/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "motorola-razr-2024",
+   "name": "Motorola Razr (2024)",
+   "brand": "Motorola",
+   "type": "foldable",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-7300x",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": 4200,
+   "year": 2024,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Official US price/date not retrieved (Motorola pages blocked)",
+    "other": null
+   },
+   "sources": [
+    "https://motorolanews.com/new-motorola-razr-family-2024/",
+    "https://en-us.support.motorola.com/app/answers/detail/a_id/181473/~/specifications---motorola-razr-+-2024"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "motorola-razr-plus-2025",
+   "name": "Motorola Razr+ (2025)",
+   "brand": "Motorola",
+   "type": "foldable",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8s-gen-3",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 4000,
+   "year": 2025,
+   "launch": {
+    "date": "2025-05-15",
+    "price_usd": 999.99,
+    "price_note": "US price; date is US availability date (announced late April 2025)",
+    "other": null
+   },
+   "sources": [
+    "https://en-us.support.motorola.com/app/answers/detail/a_id/187130/~/specifications---motorola-razr-+-2025",
+    "https://www.motorola.com/us/en/p/phones/razr/razrplus2025/razrplus2025"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "nothing-phone-2",
+   "name": "Nothing Phone (2)",
+   "brand": "Nothing",
+   "type": "phone",
+   "models": [
+    "A065"
+   ],
+   "codename": null,
+   "chip": "snapdragon-8-plus-gen-1",
+   "ram_gb": [
+    8,
+    12
+   ],
+   "battery_mah": 4700,
+   "year": 2023,
+   "launch": {
+    "date": "2023-07-11",
+    "price_usd": 599,
+    "price_note": "US launch price 8/128GB per press coverage; EU store lists EUR 699 for 12/256GB",
+    "other": null
+   },
+   "sources": [
+    "https://checkout-eu.nothing.tech/pages/phone-2",
+    "https://us.nothing.tech/pages/phone-2"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "nothing-phone-2a",
+   "name": "Nothing Phone (2a)",
+   "brand": "Nothing",
+   "type": "phone",
+   "models": [
+    "A142"
+   ],
+   "codename": null,
+   "chip": "dimensity-7200-pro",
+   "ram_gb": [
+    8,
+    12
+   ],
+   "battery_mah": 5000,
+   "year": 2024,
+   "launch": {
+    "date": "2024-03-05",
+    "price_usd": null,
+    "price_note": "Not sold at US retail at launch (Developer Program only)",
+    "other": {
+     "currency": "GBP",
+     "amount": 319,
+     "market": "UK"
+    }
+   },
+   "sources": [
+    "https://intl.nothing.tech/products/phone-2a",
+    "https://checkout.nothing.tech/pages/phone-2a"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "nothing-phone-3",
+   "name": "Nothing Phone (3)",
+   "brand": "Nothing",
+   "type": "phone",
+   "models": [
+    "A024"
+   ],
+   "codename": null,
+   "chip": "snapdragon-8s-gen-4",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 5150,
+   "year": 2025,
+   "launch": {
+    "date": "2025-07-01",
+    "price_usd": 799,
+    "price_note": "US price 12/256GB at launch; not re-verified on official page",
+    "other": null
+   },
+   "sources": [
+    "https://nothing.tech/products/phone-3",
+    "https://support.nothing.tech/hc/en-us/sections/36456741960465-Product-Feature"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "realme-gt-6",
+   "name": "Realme GT 6",
+   "brand": "Realme",
+   "type": "phone",
+   "models": [
+    "RMX3851"
+   ],
+   "codename": null,
+   "chip": "snapdragon-8s-gen-3",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 5500,
+   "year": 2024,
+   "launch": {
+    "date": "2024-06-20",
+    "price_usd": null,
+    "price_note": "Not officially sold in US; official price not retrieved",
+    "other": null
+   },
+   "sources": [
+    "https://www.realme.com/global/realme-gt-6/specs",
+    "https://www.realme.com/global/realme-gt-6"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "realme-gt-7-pro",
+   "name": "Realme GT 7 Pro",
+   "brand": "Realme",
+   "type": "phone",
+   "models": [
+    "RMX5010"
+   ],
+   "codename": null,
+   "chip": "snapdragon-8-elite",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 5800,
+   "year": 2024,
+   "launch": {
+    "date": "2024-11-26",
+    "price_usd": null,
+    "price_note": "Not sold in US; date is India launch (China launch earlier, 6500 mAh variant)",
+    "other": {
+     "currency": "INR",
+     "amount": 59999,
+     "market": "India"
+    }
+   },
+   "sources": [
+    "https://www.realme.com/global/newsroom/realme-gt-7-pro-snapdragon-8-elite-chipset",
+    "https://www.realme.com/in/newsroom/realme-gt7-pro-snapdragon-8elite-chipset"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "lenovo-legion-tab-tb320fc",
+   "name": "Lenovo Legion Tab (TB320FC)",
+   "brand": "Lenovo",
+   "type": "tablet",
+   "models": [
+    "TB320FC"
+   ],
+   "codename": null,
+   "chip": "snapdragon-8-plus-gen-1",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 6550,
+   "year": 2024,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Not officially sold in US; official launch date not retrieved",
+    "other": {
+     "currency": "EUR",
+     "amount": 599,
+     "market": "Europe (per Notebookcheck, not official)"
+    }
+   },
+   "sources": [
+    "https://psref.lenovo.com/Product/Legion_Tab",
+    "https://pcsupport.lenovo.com/us/en/products/tablets/legion-series-tablets/lenovo-legion-tab-tb320fc/troubleshooting"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "lenovo-legion-tab-8-8-gen3",
+   "name": "Lenovo Legion Tab (8.8\", Gen 3)",
+   "brand": "Lenovo",
+   "type": "tablet",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-3",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 6550,
+   "year": 2025,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Launch date/price not found; PSREF last modified 2024-12-25",
+    "other": null
+   },
+   "sources": [
+    "https://psref.lenovo.com/syspool/Sys/PDF/Lenovo_Tablets/Legion_Tab_8.8_3/Legion_Tab_8.8_3_Spec.html"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "lenovo-tab-p12",
+   "name": "Lenovo Tab P12",
+   "brand": "Lenovo",
+   "type": "tablet",
+   "models": [
+    "TB370FU"
+   ],
+   "codename": null,
+   "chip": "dimensity-7050",
+   "ram_gb": [
+    4,
+    8
+   ],
+   "battery_mah": 10200,
+   "year": 2023,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Launch date/price not retrieved",
+    "other": null
+   },
+   "sources": [
+    "https://psref.lenovo.com/product/Lenovo%20Tablets/Tab_P12"
+   ],
+   "checked": "2026-12-21"
+  }
+ ]
+}

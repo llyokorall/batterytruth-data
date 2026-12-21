@@ -1,0 +1,524 @@
+{
+ "schema": 1,
+ "chips": [
+  {
+   "id": "snapdragon-8-gen-3",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 8 Gen 3",
+   "soc_models": [
+    "SM8650"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.3,
+     "cls": "prime"
+    },
+    {
+     "count": 5,
+     "ghz": 3.2,
+     "cls": "perf"
+    },
+    {
+     "count": 2,
+     "ghz": 2.3,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Qualcomm Adreno (model number not stated in brief)",
+   "year": 2023,
+   "sources": [
+    "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/images/company/news-media/media-center/press-kits/snapdragon-summit-2023/documents/Snapdragon8Gen3_%20ProductBrief.pdf",
+    "https://news.samsung.com/us/enter-new-era-of-mobile-ai-samsung-galaxy-s24-series/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Clock figures are Qualcomm's generic brief (part SM8650-AB). Samsung's 'for Galaxy' variant may clock higher; Samsung pages checked do not state it."
+  },
+  {
+   "id": "snapdragon-8-elite-for-galaxy",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 8 Elite for Galaxy",
+   "soc_models": [
+    "SM8750"
+   ],
+   "process_nm": 3,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 4.47,
+     "cls": "prime"
+    },
+    {
+     "count": 6,
+     "ghz": 3.53,
+     "cls": "perf"
+    }
+   ],
+   "gpu": "Qualcomm Adreno (model number not stated in brief)",
+   "year": 2024,
+   "sources": [
+    "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Snapdragon-8-Elite-SM8750-3-AB-Product-Brief.pdf",
+    "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-elite-mobile-platform",
+    "https://news.samsung.com/us/samsung-galaxy-s25-series-sets-standard-of-ai-phone-true-ai-companion-unpacked2025/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Fetched Qualcomm brief for SM8750-3-AB lists 2 Prime up to 4.32 GHz + 5 Performance up to 3.53 GHz (7-core bin). 4.47 GHz prime comes from Qualcomm's product page via search summary; the count of 6 performance cores (8-core Galaxy config) was not directly confirmed in a fetched Qualcomm/Samsung page."
+  },
+  {
+   "id": "snapdragon-8-elite-gen-5",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 8 Elite Gen 5 Mobile Platform (for Galaxy)",
+   "soc_models": [
+    "SM8850"
+   ],
+   "process_nm": 3,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 4.6,
+     "cls": "prime"
+    },
+    {
+     "count": 6,
+     "ghz": 3.62,
+     "cls": "perf"
+    }
+   ],
+   "gpu": "Qualcomm Adreno (model number not stated in brief)",
+   "year": 2025,
+   "sources": [
+    "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/images/company/news-media/media-center/press-kits/snapdragon-summit-2025-press-kit/day-2-/documents/Snapdragon8EliteGen5_ProductBrief.pdf",
+    "https://news.samsung.com/us/samsung-unveils-galaxy-s26-series-most-intuitive-galaxy-ai-phone-yet/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Qualcomm brief: 2 Prime up to 4.6 GHz, 6 Performance up to 3.62 GHz (other Qualcomm briefs list a 4.74 GHz bin and a 5-perf-core bin). Which bin the Galaxy variant uses is not stated on Samsung's page."
+  },
+  {
+   "id": "exynos-2500",
+   "vendor": "Samsung",
+   "name": "Exynos 2500",
+   "soc_models": [],
+   "process_nm": 3,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.3,
+     "cls": "prime"
+    },
+    {
+     "count": 2,
+     "ghz": 2.74,
+     "cls": "perf"
+    },
+    {
+     "count": 5,
+     "ghz": 2.36,
+     "cls": "perf"
+    },
+    {
+     "count": 2,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Samsung Xclipse 950",
+   "year": 2025,
+   "sources": [
+    "https://semiconductor.samsung.com/processor/mobile-processor/exynos-2500/",
+    "https://news.samsung.com/us/samsung-galaxy-z-flip7-a-pocket-sized-ai-powerhouse-with-a-new-edge-to-edge-flexwindow/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Deca-core 1+2+5+2 (Cortex-X925/A725/A725/A520) per Samsung Semiconductor product page (via search summary). soc_models left empty: Build.SOC_MODEL not found in official sources."
+  },
+  {
+   "id": "exynos-1580",
+   "vendor": "Samsung",
+   "name": "Exynos 1580",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 2.9,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.6,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.95,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Samsung Xclipse 540",
+   "year": 2025,
+   "sources": [
+    "https://semiconductor.samsung.com/processor/mobile-processor/exynos-1580/",
+    "https://semiconductor.samsung.com/processor/mobile-processor/",
+    "https://news.samsung.com/us/samsung-new-galaxy-a56-a36-a26-5g-marks-step-forward-with-ai-for-everyone/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Part number S5E8855 per Samsung Semiconductor (via search summary); Samsung listing status showed 'Sample'."
+  },
+  {
+   "id": "dimensity-9400-plus",
+   "vendor": "MediaTek",
+   "name": "MediaTek Dimensity 9400+",
+   "soc_models": [],
+   "process_nm": null,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.73,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": null,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": null,
+     "cls": "perf"
+    }
+   ],
+   "gpu": "Arm Immortalis-G925 (12-core)",
+   "year": 2025,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9400-plus",
+    "https://news.samsung.com/global/meet-samsung-galaxy-tab-s11-series-packing-everything-you-expect-from-a-premium-tablet"
+   ],
+   "checked": "2026-12-21",
+   "notes": "1x Cortex-X925 up to 3.73 GHz + 3x Cortex-X4 + 4x Cortex-A720; clocks of the X4/A720 groups and process node not confirmed on pages checked (base 9400 is TSMC 3nm, not assumed for 9400+). Samsung says 'enhanced 3nm processor' for Tab S11."
+  }
+ ],
+ "devices": [
+  {
+   "id": "samsung-galaxy-s24",
+   "name": "Samsung Galaxy S24",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-3",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": 4000,
+   "year": 2024,
+   "launch": {
+    "date": "2024-01-31",
+    "price_usd": 799.99,
+    "price_note": "US MSRP starting price, 128GB; US on-sale date Jan 31 2024 (unveiled Jan 17 2024)",
+    "other": null
+   },
+   "sources": [
+    "https://news.samsung.com/us/enter-new-era-of-mobile-ai-samsung-galaxy-s24-series/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "battery_mah is Samsung's 'typical' value; rated (minimum) capacity is 3,880 mAh. US model uses Snapdragon 8 Gen 3 for Galaxy; other markets use Exynos 2400 (not recorded here)."
+  },
+  {
+   "id": "samsung-galaxy-s24-ultra",
+   "name": "Samsung Galaxy S24 Ultra",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-3",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 5000,
+   "year": 2024,
+   "launch": {
+    "date": "2024-01-31",
+    "price_usd": 1299.99,
+    "price_note": "US MSRP starting price, 256GB; US on-sale date Jan 31 2024",
+    "other": null
+   },
+   "sources": [
+    "https://news.samsung.com/us/enter-new-era-of-mobile-ai-samsung-galaxy-s24-series/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "battery_mah is Samsung's 'typical' value; rated (minimum) capacity is 4,855 mAh."
+  },
+  {
+   "id": "samsung-galaxy-s25",
+   "name": "Samsung Galaxy S25",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-elite-for-galaxy",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 4000,
+   "year": 2025,
+   "launch": {
+    "date": "2025-02-07",
+    "price_usd": 799.99,
+    "price_note": "US MSRP starting price, 128GB; general availability Feb 7 2025 (unveiled Jan 22 2025)",
+    "other": null
+   },
+   "sources": [
+    "https://news.samsung.com/us/samsung-galaxy-s25-series-sets-standard-of-ai-phone-true-ai-companion-unpacked2025/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "battery_mah is Samsung's 'typical' value; rated (minimum) capacity is 3,880 mAh."
+  },
+  {
+   "id": "samsung-galaxy-s25-ultra",
+   "name": "Samsung Galaxy S25 Ultra",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [
+    "SM-S938U"
+   ],
+   "codename": null,
+   "chip": "snapdragon-8-elite-for-galaxy",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 5000,
+   "year": 2025,
+   "launch": {
+    "date": "2025-02-07",
+    "price_usd": 1299.99,
+    "price_note": "US MSRP starting price, 256GB (512GB and 1TB also sold); general availability Feb 7 2025",
+    "other": null
+   },
+   "sources": [
+    "https://news.samsung.com/us/samsung-galaxy-s25-series-sets-standard-of-ai-phone-true-ai-companion-unpacked2025/",
+    "https://www.samsung.com/us/smartphones/galaxy-s25-ultra/buy/galaxy-s25-ultra-256gb-unlocked-sm-s938uzdaxaa/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "battery_mah is Samsung's 'typical' value; rated (minimum) capacity is 4,855 mAh. Model SM-S938U is the US model from Samsung US store SKU URLs; international SM-S938B etc. not verified."
+  },
+  {
+   "id": "samsung-galaxy-s26",
+   "name": "Samsung Galaxy S26",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [
+    "SM-S942U"
+   ],
+   "codename": null,
+   "chip": "snapdragon-8-elite-gen-5",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 4300,
+   "year": 2026,
+   "launch": {
+    "date": "2026-03-11",
+    "price_usd": 899.99,
+    "price_note": "US MSRP starting price, 256GB; general availability Mar 11 2026 (unveiled Feb 25 2026)",
+    "other": null
+   },
+   "sources": [
+    "https://news.samsung.com/us/samsung-unveils-galaxy-s26-series-most-intuitive-galaxy-ai-phone-yet/",
+    "https://news.samsung.com/us/samsung-galaxy-s26-series-galaxy-buds4-series-now-available-worldwide/",
+    "https://www.samsung.com/us/smartphones/galaxy-s26/buy/galaxy-s26-512gb-unlocked-sku-sm-s942uzsfxaa/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "battery_mah is Samsung's 'typical' value; rated (minimum) capacity is 4,175 mAh. Spec table on the US page shows Snapdragon 8 Elite Gen 5 for Galaxy; other markets may use Exynos 2600 (not verified)."
+  },
+  {
+   "id": "samsung-galaxy-s26-ultra",
+   "name": "Samsung Galaxy S26 Ultra",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [
+    "SM-S948U"
+   ],
+   "codename": null,
+   "chip": "snapdragon-8-elite-gen-5",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 5000,
+   "year": 2026,
+   "launch": {
+    "date": "2026-03-11",
+    "price_usd": 1299.99,
+    "price_note": "US MSRP starting price, 256GB (512GB 12GB, 1TB 16GB RAM); general availability Mar 11 2026",
+    "other": null
+   },
+   "sources": [
+    "https://news.samsung.com/us/samsung-unveils-galaxy-s26-series-most-intuitive-galaxy-ai-phone-yet/",
+    "https://news.samsung.com/us/samsung-galaxy-s26-series-galaxy-buds4-series-now-available-worldwide/",
+    "https://www.samsung.com/us/smartphones/galaxy-s26-ultra/buy/galaxy-s26-ultra-256gb-unlocked-sku-sm-s948ulbaxaa/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "battery_mah is Samsung's 'typical' value; rated (minimum) capacity is 4,855 mAh. US spec table lists 12GB RAM for 256/512GB and 16GB for 1TB."
+  },
+  {
+   "id": "samsung-galaxy-z-fold6",
+   "name": "Samsung Galaxy Z Fold6",
+   "brand": "Samsung",
+   "type": "foldable",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-3",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 4400,
+   "year": 2024,
+   "launch": {
+    "date": "2024-07-24",
+    "price_usd": 1899.99,
+    "price_note": "US MSRP starting price, 256GB; US availability Jul 24 2024 (unveiled Jul 10 2024)",
+    "other": null
+   },
+   "sources": [
+    "https://news.samsung.com/us/samsung-galaxy-z-fold6-flip6-buds3-series-elevate-galaxy-ai-new-heights-unpacked-2024",
+    "https://news.samsung.com/us/newest-samsung-galaxy-devices-unveiled-unpacked-2024-paris-now-available-in-us/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "battery_mah is Samsung's 'typical' value; rated (minimum) capacity is 4,270 mAh (dual battery)."
+  },
+  {
+   "id": "samsung-galaxy-z-flip6",
+   "name": "Samsung Galaxy Z Flip6",
+   "brand": "Samsung",
+   "type": "foldable",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-3",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 4000,
+   "year": 2024,
+   "launch": {
+    "date": "2024-07-24",
+    "price_usd": 1099.99,
+    "price_note": "US MSRP starting price, 256GB; US availability Jul 24 2024",
+    "other": null
+   },
+   "sources": [
+    "https://news.samsung.com/us/samsung-galaxy-z-fold6-flip6-buds3-series-elevate-galaxy-ai-new-heights-unpacked-2024",
+    "https://news.samsung.com/us/newest-samsung-galaxy-devices-unveiled-unpacked-2024-paris-now-available-in-us/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "battery_mah is Samsung's 'typical' value; rated (minimum) capacity is 3,887 mAh (dual battery)."
+  },
+  {
+   "id": "samsung-galaxy-z-fold7",
+   "name": "Samsung Galaxy Z Fold7",
+   "brand": "Samsung",
+   "type": "foldable",
+   "models": [
+    "SM-F966U"
+   ],
+   "codename": null,
+   "chip": "snapdragon-8-elite-for-galaxy",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 4400,
+   "year": 2025,
+   "launch": {
+    "date": "2025-07-25",
+    "price_usd": 1999.99,
+    "price_note": "US MSRP starting price, 256GB (512GB 12GB, 1TB 16GB); general availability Jul 25 2025",
+    "other": null
+   },
+   "sources": [
+    "https://news.samsung.com/us/samsung-galaxy-z-fold7-raising-the-bar-for-smartphones/",
+    "https://www.samsung.com/us/smartphones/galaxy-z-fold7/buy/galaxy-z-fold7-256gb-unlocked-sku-sm-f966uzkaxaa/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "battery_mah is Samsung's 'typical' value; rated (minimum) capacity is 4,272 mAh (dual battery)."
+  },
+  {
+   "id": "samsung-galaxy-z-flip7",
+   "name": "Samsung Galaxy Z Flip7",
+   "brand": "Samsung",
+   "type": "foldable",
+   "models": [
+    "SM-F766U"
+   ],
+   "codename": null,
+   "chip": "exynos-2500",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 4300,
+   "year": 2025,
+   "launch": {
+    "date": "2025-07-25",
+    "price_usd": 1099.99,
+    "price_note": "US MSRP starting price, 256GB; general availability Jul 25 2025 (the cheaper Z Flip7 FE with Exynos 2400 is a separate model, not included)",
+    "other": null
+   },
+   "sources": [
+    "https://news.samsung.com/us/samsung-galaxy-z-flip7-a-pocket-sized-ai-powerhouse-with-a-new-edge-to-edge-flexwindow/",
+    "https://www.samsung.com/us/smartphones/galaxy-z-flip7/buy/galaxy-z-flip7-256gb-verizon-sku-sm-f766udbavzw/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "battery_mah is Samsung's 'typical' value; rated (minimum) capacity is 4,174 mAh (dual battery)."
+  },
+  {
+   "id": "samsung-galaxy-a56-5g",
+   "name": "Samsung Galaxy A56 5G",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "exynos-1580",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": 5000,
+   "year": 2025,
+   "launch": {
+    "date": null,
+    "price_usd": 499.99,
+    "price_note": "US MSRP starting price (128GB/256GB options); exact US on-sale date not stated on pages checked",
+    "other": null
+   },
+   "sources": [
+    "https://news.samsung.com/us/samsung-new-galaxy-a56-a36-a26-5g-marks-step-forward-with-ai-for-everyone/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "battery_mah is Samsung's 'typical' value; rated (minimum) capacity is 4,905 mAh. RAM 8GB inferred from the A56/A36/A26 spec row order (8GB+128GB listed first, then 6GB+128GB twice); verify before relying."
+  },
+  {
+   "id": "samsung-galaxy-tab-s11-ultra",
+   "name": "Samsung Galaxy Tab S11 Ultra",
+   "brand": "Samsung",
+   "type": "tablet",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-9400-plus",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 11600,
+   "year": 2025,
+   "launch": {
+    "date": "2025-09-04",
+    "price_usd": 1199.99,
+    "price_note": "US MSRP starting price per Samsung US newsroom (via search summary, page not fetched directly); 256GB assumed base; on sale Sep 4 2025 in select markets",
+    "other": null
+   },
+   "sources": [
+    "https://news.samsung.com/global/meet-samsung-galaxy-tab-s11-series-packing-everything-you-expect-from-a-premium-tablet"
+   ],
+   "checked": "2026-12-21",
+   "notes": "battery_mah is Samsung's 'typical' value; rated (minimum) capacity is 11,374 mAh. RAM options: 12GB (256/512GB), 16GB (1TB)."
+  }
+ ]
+}
