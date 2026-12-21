@@ -1,31 +1,641 @@
 {
-  "schema": 1,
-  "chips": [
-    {"id":"apple-a17-pro","vendor":"Apple","name":"Apple A17 Pro","soc_models":[],"process_nm":3,"cores":[{"count":2,"ghz":null,"cls":"perf"},{"count":4,"ghz":null,"cls":"eff"}],"gpu":"Apple GPU 6-core","year":2023,"sources":["https://www.apple.com/newsroom/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/"],"checked":"2026-12-21","note":"Apple khong cong bo xung nhip; 6 nhan CPU (2P+4E) theo trang tech specs Apple, newsroom chi neu GPU 6 nhan + 3nm"},
-    {"id":"apple-a18","vendor":"Apple","name":"Apple A18","soc_models":[],"process_nm":3,"cores":[{"count":2,"ghz":null,"cls":"perf"},{"count":4,"ghz":null,"cls":"eff"}],"gpu":"Apple GPU 5-core","year":2024,"sources":["https://www.apple.com/newsroom/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/"],"checked":"2026-12-21","note":"Newsroom: CPU 6 nhan, GPU 5 nhan, 3nm the he thu hai; chia 2P+4E theo Apple"},
-    {"id":"apple-a18-pro","vendor":"Apple","name":"Apple A18 Pro","soc_models":[],"process_nm":3,"cores":[{"count":2,"ghz":null,"cls":"perf"},{"count":4,"ghz":null,"cls":"eff"}],"gpu":"Apple GPU 6-core","year":2024,"sources":["https://www.apple.com/newsroom/2024/09/apple-debuts-iphone-16-pro-and-iphone-16-pro-max/"],"checked":"2026-12-21","note":"GPU 6 nhan theo newsroom; so nhan CPU 6 (2P+4E) theo Apple; nm: 3nm the he thu hai"},
-    {"id":"apple-a19-pro","vendor":"Apple","name":"Apple A19 Pro","soc_models":[],"process_nm":null,"cores":[{"count":2,"ghz":null,"cls":"perf"},{"count":4,"ghz":null,"cls":"eff"}],"gpu":"Apple GPU 6-core","year":2025,"sources":["https://www.apple.com/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max/"],"checked":"2026-12-21","note":"Newsroom khong neu nm; chia 2P+4E theo Apple"},
-    {"id":"apple-a20-pro","vendor":"Apple","name":"Apple A20 Pro","soc_models":[],"process_nm":2,"cores":[{"count":6,"ghz":null,"cls":"mixed"}],"gpu":"Apple GPU 7-core","year":2026,"sources":["https://apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"],"checked":"2026-12-21","note":"Newsroom: CPU 6 nhan, GPU 7 nhan, 2nm; chua ro chia P/E"},
-    {"id":"apple-m4","vendor":"Apple","name":"Apple M4","soc_models":[],"process_nm":3,"cores":[{"count":4,"ghz":null,"cls":"perf"},{"count":6,"ghz":null,"cls":"eff"}],"gpu":"Apple GPU 10-core","year":2024,"sources":["https://www.apple.com/newsroom/2024/05/apple-unveils-stunning-new-ipad-pro-with-m4-chip-and-apple-pencil-pro/"],"checked":"2026-12-21","note":"Ban 256/512GB dung M4 9 nhan CPU (3P+6E)"},
-    {"id":"google-tensor-g2","vendor":"Google","name":"Google Tensor G2","soc_models":[],"process_nm":null,"cores":[{"count":2,"ghz":2.4,"cls":"prime"},{"count":2,"ghz":2.2,"cls":"perf"},{"count":4,"ghz":1.8,"cls":"eff"}],"gpu":"Mali-G710 MP7","year":2022,"sources":["https://store.google.com/magazine/compare_pixel?hl=en-GB","https://blog.google/products/pixel/google-pixel-tablet/"],"checked":"2026-12-21","note":"Google Store ghi xung 2.4/2.2/1.8GHz octa-core; chia 2+2+4 va ten GPU la thong tin pho bien, Google khong cong bo; nm khong xac nhan"},
-    {"id":"google-tensor-g3","vendor":"Google","name":"Google Tensor G3","soc_models":[],"process_nm":null,"cores":[{"count":1,"ghz":null,"cls":"prime"},{"count":4,"ghz":null,"cls":"perf"},{"count":4,"ghz":null,"cls":"eff"}],"gpu":"Mali-G715","year":2023,"sources":["https://blog.google/products/pixel/google-tensor-g3-pixel-8/"],"checked":"2026-12-21","note":"Google khong cong bo cau hinh/nm/xung; 1+4+4 va GPU la thong tin pho bien tu bao chi"},
-    {"id":"google-tensor-g4","vendor":"Google","name":"Google Tensor G4","soc_models":[],"process_nm":null,"cores":[{"count":1,"ghz":null,"cls":"prime"},{"count":3,"ghz":null,"cls":"perf"},{"count":4,"ghz":null,"cls":"eff"}],"gpu":"Mali-G715","year":2024,"sources":["https://blog.google/products/pixel/google-pixel-9-pro-xl/"],"checked":"2026-12-21","note":"Google khong cong bo cau hinh/nm/xung; 1+3+4 va GPU la thong tin pho bien tu bao chi"},
-    {"id":"google-tensor-g5","vendor":"Google","name":"Google Tensor G5","soc_models":[],"process_nm":3,"cores":[{"count":1,"ghz":null,"cls":"prime"},{"count":5,"ghz":null,"cls":"perf"},{"count":2,"ghz":null,"cls":"eff"}],"gpu":null,"year":2025,"sources":["https://blog.google/products-and-platforms/devices/pixel/tensor-g5-pixel-10/"],"checked":"2026-12-21","note":"Blog Google: TSMC 3nm, 1 lon + 5 vua + 2 nho; Google khong cong bo xung/GPU"},
-    {"id":"google-tensor-g6","vendor":"Google","name":"Google Tensor G6","soc_models":[],"process_nm":null,"cores":[],"gpu":null,"year":2026,"sources":["https://blog.google/products-and-platforms/devices/pixel/google-pixel-11-pro-xl/"],"checked":"2026-12-21","note":"Blog Google khong neu nm/nhan; bao chi mau thuan (3nm vs 2nm) nen de trong"}
-  ],
-  "devices": [
-    {"id":"apple-iphone-15-pro","name":"Apple iPhone 15 Pro","brand":"Apple","type":"phone","models":["iPhone16,1"],"codename":null,"chip":"apple-a17-pro","ram_gb":[],"battery_mah":null,"year":2023,"launch":{"date":"2023-09-22","price_usd":999,"price_note":"US MSRP tu 999 USD luc ra mat (ban 128GB theo thong le, newsroom chi ghi gia khoi diem)","other":null},"sources":["https://www.apple.com/newsroom/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/"],"checked":"2026-12-21"},
-    {"id":"apple-iphone-16","name":"Apple iPhone 16","brand":"Apple","type":"phone","models":["iPhone17,3"],"codename":null,"chip":"apple-a18","ram_gb":[],"battery_mah":null,"year":2024,"launch":{"date":"2024-09-20","price_usd":799,"price_note":"US MSRP khoi diem luc ra mat","other":null},"sources":["https://www.apple.com/newsroom/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/"],"checked":"2026-12-21"},
-    {"id":"apple-iphone-16-pro-max","name":"Apple iPhone 16 Pro Max","brand":"Apple","type":"phone","models":["iPhone17,2"],"codename":null,"chip":"apple-a18-pro","ram_gb":[],"battery_mah":null,"year":2024,"launch":{"date":"2024-09-20","price_usd":1199,"price_note":"US MSRP khoi diem luc ra mat (256GB)","other":null},"sources":["https://www.apple.com/newsroom/2024/09/apple-debuts-iphone-16-pro-and-iphone-16-pro-max/"],"checked":"2026-12-21"},
-    {"id":"apple-iphone-17-pro","name":"Apple iPhone 17 Pro","brand":"Apple","type":"phone","models":["iPhone18,1"],"codename":null,"chip":"apple-a19-pro","ram_gb":[],"battery_mah":null,"year":2025,"launch":{"date":"2025-09-19","price_usd":1099,"price_note":"US MSRP khoi diem luc ra mat","other":null},"sources":["https://www.apple.com/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max/"],"checked":"2026-12-21"},
-    {"id":"apple-iphone-18-pro","name":"Apple iPhone 18 Pro","brand":"Apple","type":"phone","models":[],"codename":null,"chip":"apple-a20-pro","ram_gb":[],"battery_mah":null,"year":2026,"launch":{"date":"2026-09-18","price_usd":1199,"price_note":"US MSRP khoi diem luc ra mat (256GB)","other":null},"sources":["https://apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"],"checked":"2026-12-21"},
-    {"id":"apple-ipad-pro-11-m4","name":"Apple iPad Pro 11-inch (M4)","brand":"Apple","type":"tablet","models":["iPad16,3"],"codename":null,"chip":"apple-m4","ram_gb":[8,16],"battery_mah":null,"year":2024,"launch":{"date":"2024-05-15","price_usd":999,"price_note":"US MSRP 11-inch Wi-Fi luc ra mat; 13-inch tu 1299 USD","other":null},"sources":["https://www.apple.com/newsroom/2024/05/apple-unveils-stunning-new-ipad-pro-with-m4-chip-and-apple-pencil-pro/","https://www.apple.com/ipad-pro/specs/"],"checked":"2026-12-21"},
-    {"id":"google-pixel-8-pro","name":"Google Pixel 8 Pro","brand":"Google","type":"phone","models":["Pixel 8 Pro"],"codename":"husky","chip":"google-tensor-g3","ram_gb":[12],"battery_mah":5050,"year":2023,"launch":{"date":"2023-10-12","price_usd":999,"price_note":"US gia dat truoc luc ra mat (dung luong khong xac nhan tu trang da doc)","other":null},"sources":["https://blog.google/products/pixel/google-pixel-8-pro/","https://support.google.com/pixelphone/answer/7158570?hl=en","https://source.android.com/docs/setup/reference/build-numbers"],"checked":"2026-12-21"},
-    {"id":"google-pixel-9-pro","name":"Google Pixel 9 Pro","brand":"Google","type":"phone","models":["Pixel 9 Pro"],"codename":"caiman","chip":"google-tensor-g4","ram_gb":[16],"battery_mah":4700,"year":2024,"launch":{"date":"2024-09-04","price_usd":999,"price_note":"US gia dat truoc luc ra mat","other":null},"sources":["https://blog.google/products/pixel/google-pixel-9-pro-xl/","https://support.google.com/pixelphone/answer/7158570?hl=en","https://source.android.com/docs/setup/reference/build-numbers"],"checked":"2026-12-21"},
-    {"id":"google-pixel-9-pro-fold","name":"Google Pixel 9 Pro Fold","brand":"Google","type":"foldable","models":["Pixel 9 Pro Fold"],"codename":"comet","chip":"google-tensor-g4","ram_gb":[16],"battery_mah":4650,"year":2024,"launch":{"date":"2024-09-04","price_usd":null,"price_note":"Blog Google khong ghi gia; chua xac nhan duoc tu trang chinh thuc","other":null},"sources":["https://blog.google/products/pixel/google-pixel-9-pro-xl/","https://support.google.com/pixelphone/answer/7158570?hl=en","https://source.android.com/docs/setup/reference/build-numbers"],"checked":"2026-12-21"},
-    {"id":"google-pixel-10-pro","name":"Google Pixel 10 Pro","brand":"Google","type":"phone","models":["Pixel 10 Pro"],"codename":"blazer","chip":"google-tensor-g5","ram_gb":[16],"battery_mah":4870,"year":2025,"launch":{"date":"2025-08-28","price_usd":999,"price_note":"US gia dat truoc luc ra mat","other":null},"sources":["https://blog.google/products/pixel/google-pixel-10-pro-xl/","https://support.google.com/pixelphone/answer/7158570?hl=en","https://source.android.com/docs/setup/reference/build-numbers"],"checked":"2026-12-21"},
-    {"id":"google-pixel-10-pro-fold","name":"Google Pixel 10 Pro Fold","brand":"Google","type":"foldable","models":["Pixel 10 Pro Fold"],"codename":"rango","chip":"google-tensor-g5","ram_gb":[16],"battery_mah":5015,"year":2025,"launch":{"date":"2025-10-09","price_usd":null,"price_note":"Blog Google khong ghi gia (bao chi: 1799 USD) - de trong vi chua co nguon chinh thuc","other":null},"sources":["https://blog.google/products/pixel/google-pixel-10-pro-fold/","https://support.google.com/pixelphone/answer/7158570?hl=en","https://source.android.com/docs/setup/reference/build-numbers"],"checked":"2026-12-21"},
-    {"id":"google-pixel-11-pro","name":"Google Pixel 11 Pro","brand":"Google","type":"phone","models":["Pixel 11 Pro"],"codename":"grizzly","chip":"google-tensor-g6","ram_gb":[12,16],"battery_mah":4850,"year":2026,"launch":{"date":"2026-08-20","price_usd":1099,"price_note":"US gia khoi diem luc ra mat","other":null},"sources":["https://blog.google/products-and-platforms/devices/pixel/google-pixel-11-pro-xl/","https://support.google.com/pixelphone/answer/7158570?hl=en","https://source.android.com/docs/setup/reference/build-numbers"],"checked":"2026-12-21"},
-    {"id":"google-pixel-tablet","name":"Google Pixel Tablet","brand":"Google","type":"tablet","models":["Pixel Tablet"],"codename":"tangorpro","chip":"google-tensor-g2","ram_gb":[8],"battery_mah":null,"year":2023,"launch":{"date":"2023-06-20","price_usd":499,"price_note":"US gia kem Charging Speaker Dock luc ra mat","other":null},"sources":["https://blog.google/products/pixel/google-pixel-tablet/","https://support.google.com/googlepixeltablet/answer/13555146?hl=en","https://source.android.com/docs/setup/reference/build-numbers"],"checked":"2026-12-21"}
-  ]
+ "schema": 1,
+ "chips": [
+  {
+   "id": "apple-a17-pro",
+   "vendor": "Apple",
+   "name": "Apple A17 Pro",
+   "soc_models": [],
+   "process_nm": 3,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": null,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": null,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Apple GPU 6-core",
+   "year": 2023,
+   "sources": [
+    "https://www.apple.com/newsroom/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/"
+   ],
+   "checked": "2026-12-21",
+   "note": "Apple khong cong bo xung nhip; 6 nhan CPU (2P+4E) theo trang tech specs Apple, newsroom chi neu GPU 6 nhan + 3nm"
+  },
+  {
+   "id": "apple-a18",
+   "vendor": "Apple",
+   "name": "Apple A18",
+   "soc_models": [],
+   "process_nm": 3,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": null,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": null,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Apple GPU 5-core",
+   "year": 2024,
+   "sources": [
+    "https://www.apple.com/newsroom/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/"
+   ],
+   "checked": "2026-12-21",
+   "note": "Newsroom: CPU 6 nhan, GPU 5 nhan, 3nm the he thu hai; chia 2P+4E theo Apple"
+  },
+  {
+   "id": "apple-a18-pro",
+   "vendor": "Apple",
+   "name": "Apple A18 Pro",
+   "soc_models": [],
+   "process_nm": 3,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": null,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": null,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Apple GPU 6-core",
+   "year": 2024,
+   "sources": [
+    "https://www.apple.com/newsroom/2024/09/apple-debuts-iphone-16-pro-and-iphone-16-pro-max/"
+   ],
+   "checked": "2026-12-21",
+   "note": "GPU 6 nhan theo newsroom; so nhan CPU 6 (2P+4E) theo Apple; nm: 3nm the he thu hai"
+  },
+  {
+   "id": "apple-a19-pro",
+   "vendor": "Apple",
+   "name": "Apple A19 Pro",
+   "soc_models": [],
+   "process_nm": null,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": null,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": null,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Apple GPU 6-core",
+   "year": 2025,
+   "sources": [
+    "https://www.apple.com/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max/"
+   ],
+   "checked": "2026-12-21",
+   "note": "Newsroom khong neu nm; chia 2P+4E theo Apple"
+  },
+  {
+   "id": "apple-a20-pro",
+   "vendor": "Apple",
+   "name": "Apple A20 Pro",
+   "soc_models": [],
+   "process_nm": 2,
+   "cores": [
+    {
+     "count": 6,
+     "ghz": null,
+     "cls": "mixed"
+    }
+   ],
+   "gpu": "Apple GPU 7-core",
+   "year": 2026,
+   "sources": [
+    "https://apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
+   ],
+   "checked": "2026-12-21",
+   "note": "Newsroom: CPU 6 nhan, GPU 7 nhan, 2nm; chua ro chia P/E"
+  },
+  {
+   "id": "apple-m4",
+   "vendor": "Apple",
+   "name": "Apple M4",
+   "soc_models": [],
+   "process_nm": 3,
+   "cores": [
+    {
+     "count": 4,
+     "ghz": null,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": null,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Apple GPU 10-core",
+   "year": 2024,
+   "sources": [
+    "https://www.apple.com/newsroom/2024/05/apple-unveils-stunning-new-ipad-pro-with-m4-chip-and-apple-pencil-pro/"
+   ],
+   "checked": "2026-12-21",
+   "note": "Ban 256/512GB dung M4 9 nhan CPU (3P+6E)"
+  },
+  {
+   "id": "google-tensor-g2",
+   "vendor": "Google",
+   "name": "Google Tensor G2",
+   "soc_models": [],
+   "process_nm": null,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.4,
+     "cls": "prime"
+    },
+    {
+     "count": 2,
+     "ghz": 2.2,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Mali-G710 MP7",
+   "year": 2022,
+   "sources": [
+    "https://store.google.com/magazine/compare_pixel?hl=en-GB",
+    "https://blog.google/products/pixel/google-pixel-tablet/"
+   ],
+   "checked": "2026-12-21",
+   "note": "Google Store ghi xung 2.4/2.2/1.8GHz octa-core; chia 2+2+4 va ten GPU la thong tin pho bien, Google khong cong bo; nm khong xac nhan"
+  },
+  {
+   "id": "google-tensor-g3",
+   "vendor": "Google",
+   "name": "Google Tensor G3",
+   "soc_models": [],
+   "process_nm": null,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": null,
+     "cls": "prime"
+    },
+    {
+     "count": 4,
+     "ghz": null,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": null,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Mali-G715",
+   "year": 2023,
+   "sources": [
+    "https://blog.google/products/pixel/google-tensor-g3-pixel-8/"
+   ],
+   "checked": "2026-12-21",
+   "note": "Google khong cong bo cau hinh/nm/xung; 1+4+4 va GPU la thong tin pho bien tu bao chi"
+  },
+  {
+   "id": "google-tensor-g4",
+   "vendor": "Google",
+   "name": "Google Tensor G4",
+   "soc_models": [],
+   "process_nm": null,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": null,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": null,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": null,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Mali-G715",
+   "year": 2024,
+   "sources": [
+    "https://blog.google/products/pixel/google-pixel-9-pro-xl/"
+   ],
+   "checked": "2026-12-21",
+   "note": "Google khong cong bo cau hinh/nm/xung; 1+3+4 va GPU la thong tin pho bien tu bao chi"
+  },
+  {
+   "id": "google-tensor-g5",
+   "vendor": "Google",
+   "name": "Google Tensor G5",
+   "soc_models": [],
+   "process_nm": 3,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": null,
+     "cls": "prime"
+    },
+    {
+     "count": 5,
+     "ghz": null,
+     "cls": "perf"
+    },
+    {
+     "count": 2,
+     "ghz": null,
+     "cls": "eff"
+    }
+   ],
+   "gpu": null,
+   "year": 2025,
+   "sources": [
+    "https://blog.google/products-and-platforms/devices/pixel/tensor-g5-pixel-10/"
+   ],
+   "checked": "2026-12-21",
+   "note": "Blog Google: TSMC 3nm, 1 lon + 5 vua + 2 nho; Google khong cong bo xung/GPU"
+  },
+  {
+   "id": "google-tensor-g6",
+   "vendor": "Google",
+   "name": "Google Tensor G6",
+   "soc_models": [],
+   "process_nm": null,
+   "cores": [],
+   "gpu": null,
+   "year": 2026,
+   "sources": [
+    "https://blog.google/products-and-platforms/devices/pixel/google-pixel-11-pro-xl/"
+   ],
+   "checked": "2026-12-21",
+   "note": "Blog Google khong neu nm/nhan; bao chi mau thuan (3nm vs 2nm) nen de trong"
+  }
+ ],
+ "devices": [
+  {
+   "id": "apple-iphone-15-pro",
+   "name": "Apple iPhone 15 Pro",
+   "brand": "Apple",
+   "type": "phone",
+   "models": [
+    "iPhone16,1"
+   ],
+   "codename": null,
+   "chip": "apple-a17-pro",
+   "ram_gb": [],
+   "battery_mah": null,
+   "year": 2023,
+   "launch": {
+    "date": "2023-09-22",
+    "price_usd": 999,
+    "price_note": "US MSRP tu 999 USD luc ra mat (ban 128GB theo thong le, newsroom chi ghi gia khoi diem)",
+    "other": null
+   },
+   "sources": [
+    "https://www.apple.com/newsroom/2023/09/apple-unveils-iphone-15-pro-and-iphone-15-pro-max/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "apple-iphone-16",
+   "name": "Apple iPhone 16",
+   "brand": "Apple",
+   "type": "phone",
+   "models": [
+    "iPhone17,3"
+   ],
+   "codename": null,
+   "chip": "apple-a18",
+   "ram_gb": [],
+   "battery_mah": null,
+   "year": 2024,
+   "launch": {
+    "date": "2024-09-20",
+    "price_usd": 799,
+    "price_note": "US MSRP khoi diem luc ra mat",
+    "other": null
+   },
+   "sources": [
+    "https://www.apple.com/newsroom/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "apple-iphone-16-pro-max",
+   "name": "Apple iPhone 16 Pro Max",
+   "brand": "Apple",
+   "type": "phone",
+   "models": [
+    "iPhone17,2"
+   ],
+   "codename": null,
+   "chip": "apple-a18-pro",
+   "ram_gb": [],
+   "battery_mah": null,
+   "year": 2024,
+   "launch": {
+    "date": "2024-09-20",
+    "price_usd": 1199,
+    "price_note": "US MSRP khoi diem luc ra mat (256GB)",
+    "other": null
+   },
+   "sources": [
+    "https://www.apple.com/newsroom/2024/09/apple-debuts-iphone-16-pro-and-iphone-16-pro-max/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "apple-iphone-17-pro",
+   "name": "Apple iPhone 17 Pro",
+   "brand": "Apple",
+   "type": "phone",
+   "models": [
+    "iPhone18,1"
+   ],
+   "codename": null,
+   "chip": "apple-a19-pro",
+   "ram_gb": [],
+   "battery_mah": null,
+   "year": 2025,
+   "launch": {
+    "date": "2025-09-19",
+    "price_usd": 1099,
+    "price_note": "US MSRP khoi diem luc ra mat",
+    "other": null
+   },
+   "sources": [
+    "https://www.apple.com/newsroom/2025/09/apple-unveils-iphone-17-pro-and-iphone-17-pro-max/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "apple-iphone-18-pro",
+   "name": "Apple iPhone 18 Pro",
+   "brand": "Apple",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "apple-a20-pro",
+   "ram_gb": [],
+   "battery_mah": null,
+   "year": 2026,
+   "launch": {
+    "date": "2026-09-18",
+    "price_usd": 1199,
+    "price_note": "US MSRP khoi diem luc ra mat (256GB)",
+    "other": null
+   },
+   "sources": [
+    "https://apple.com/newsroom/2026/09/apple-debuts-iphone-18-pro-and-iphone-18-pro-max/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "apple-ipad-pro-11-m4",
+   "name": "Apple iPad Pro 11-inch (M4)",
+   "brand": "Apple",
+   "type": "tablet",
+   "models": [
+    "iPad16,3"
+   ],
+   "codename": null,
+   "chip": "apple-m4",
+   "ram_gb": [
+    8,
+    16
+   ],
+   "battery_mah": null,
+   "year": 2024,
+   "launch": {
+    "date": "2024-05-15",
+    "price_usd": 999,
+    "price_note": "US MSRP 11-inch Wi-Fi luc ra mat; 13-inch tu 1299 USD",
+    "other": null
+   },
+   "sources": [
+    "https://www.apple.com/newsroom/2024/05/apple-unveils-stunning-new-ipad-pro-with-m4-chip-and-apple-pencil-pro/",
+    "https://www.apple.com/ipad-pro/specs/"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "google-pixel-8-pro",
+   "name": "Google Pixel 8 Pro",
+   "brand": "Google",
+   "type": "phone",
+   "models": [
+    "Pixel 8 Pro"
+   ],
+   "codename": "husky",
+   "chip": "google-tensor-g3",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 5050,
+   "year": 2023,
+   "launch": {
+    "date": "2023-10-12",
+    "price_usd": 999,
+    "price_note": "US gia dat truoc luc ra mat (dung luong khong xac nhan tu trang da doc)",
+    "other": null
+   },
+   "sources": [
+    "https://blog.google/products/pixel/google-pixel-8-pro/",
+    "https://support.google.com/pixelphone/answer/7158570?hl=en",
+    "https://source.android.com/docs/setup/reference/build-numbers"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "google-pixel-9-pro",
+   "name": "Google Pixel 9 Pro",
+   "brand": "Google",
+   "type": "phone",
+   "models": [
+    "Pixel 9 Pro"
+   ],
+   "codename": "caiman",
+   "chip": "google-tensor-g4",
+   "ram_gb": [
+    16
+   ],
+   "battery_mah": 4700,
+   "year": 2024,
+   "launch": {
+    "date": "2024-09-04",
+    "price_usd": 999,
+    "price_note": "US gia dat truoc luc ra mat",
+    "other": null
+   },
+   "sources": [
+    "https://blog.google/products/pixel/google-pixel-9-pro-xl/",
+    "https://support.google.com/pixelphone/answer/7158570?hl=en",
+    "https://source.android.com/docs/setup/reference/build-numbers"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "google-pixel-9-pro-fold",
+   "name": "Google Pixel 9 Pro Fold",
+   "brand": "Google",
+   "type": "foldable",
+   "models": [
+    "Pixel 9 Pro Fold"
+   ],
+   "codename": "comet",
+   "chip": "google-tensor-g4",
+   "ram_gb": [
+    16
+   ],
+   "battery_mah": 4650,
+   "year": 2024,
+   "launch": {
+    "date": "2024-09-04",
+    "price_usd": null,
+    "price_note": "Blog Google khong ghi gia; chua xac nhan duoc tu trang chinh thuc",
+    "other": null
+   },
+   "sources": [
+    "https://blog.google/products/pixel/google-pixel-9-pro-xl/",
+    "https://support.google.com/pixelphone/answer/7158570?hl=en",
+    "https://source.android.com/docs/setup/reference/build-numbers"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "google-pixel-10-pro",
+   "name": "Google Pixel 10 Pro",
+   "brand": "Google",
+   "type": "phone",
+   "models": [
+    "Pixel 10 Pro"
+   ],
+   "codename": "blazer",
+   "chip": "google-tensor-g5",
+   "ram_gb": [
+    16
+   ],
+   "battery_mah": 4870,
+   "year": 2025,
+   "launch": {
+    "date": "2025-08-28",
+    "price_usd": 999,
+    "price_note": "US gia dat truoc luc ra mat",
+    "other": null
+   },
+   "sources": [
+    "https://blog.google/products/pixel/google-pixel-10-pro-xl/",
+    "https://support.google.com/pixelphone/answer/7158570?hl=en",
+    "https://source.android.com/docs/setup/reference/build-numbers"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "google-pixel-10-pro-fold",
+   "name": "Google Pixel 10 Pro Fold",
+   "brand": "Google",
+   "type": "foldable",
+   "models": [
+    "Pixel 10 Pro Fold"
+   ],
+   "codename": "rango",
+   "chip": "google-tensor-g5",
+   "ram_gb": [
+    16
+   ],
+   "battery_mah": 5015,
+   "year": 2025,
+   "launch": {
+    "date": "2025-10-09",
+    "price_usd": null,
+    "price_note": "Blog Google khong ghi gia (bao chi: 1799 USD) - de trong vi chua co nguon chinh thuc",
+    "other": null
+   },
+   "sources": [
+    "https://blog.google/products/pixel/google-pixel-10-pro-fold/",
+    "https://support.google.com/pixelphone/answer/7158570?hl=en",
+    "https://source.android.com/docs/setup/reference/build-numbers"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "google-pixel-11-pro",
+   "name": "Google Pixel 11 Pro",
+   "brand": "Google",
+   "type": "phone",
+   "models": [
+    "Pixel 11 Pro"
+   ],
+   "codename": "grizzly",
+   "chip": "google-tensor-g6",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 4850,
+   "year": 2026,
+   "launch": {
+    "date": "2026-08-20",
+    "price_usd": 1099,
+    "price_note": "US gia khoi diem luc ra mat",
+    "other": null
+   },
+   "sources": [
+    "https://blog.google/products-and-platforms/devices/pixel/google-pixel-11-pro-xl/",
+    "https://support.google.com/pixelphone/answer/7158570?hl=en",
+    "https://source.android.com/docs/setup/reference/build-numbers"
+   ],
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "google-pixel-tablet",
+   "name": "Google Pixel Tablet",
+   "brand": "Google",
+   "type": "tablet",
+   "models": [
+    "Pixel Tablet"
+   ],
+   "codename": "tangorpro",
+   "chip": "google-tensor-g2",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": null,
+   "year": 2023,
+   "launch": {
+    "date": "2023-06-20",
+    "price_usd": 499,
+    "price_note": "US gia kem Charging Speaker Dock luc ra mat",
+    "other": null
+   },
+   "sources": [
+    "https://blog.google/products/pixel/google-pixel-tablet/",
+    "https://support.google.com/googlepixeltablet/answer/13555146?hl=en",
+    "https://source.android.com/docs/setup/reference/build-numbers"
+   ],
+   "checked": "2026-12-21"
+  }
+ ]
 }

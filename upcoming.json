@@ -1,35 +1,162 @@
 {
-  "schema": 1,
-  "chips": [
-    {"id": "snapdragon-8-elite-gen-6", "vendor": "Qualcomm", "name": "Snapdragon 8 Elite Gen 6", "soc_models": [], "process_nm": 2,
-     "cores": [{"count": 2, "ghz": 5.0, "cls": "prime"}, {"count": 6, "ghz": 4.0, "cls": "perf"}], "gpu": "Adreno (model not confirmed)", "year": 2026,
-     "sources": ["https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-elite-gen-6-mobile-platform", "https://www.notebookcheck.net/Qualcomm-intros-Snapdragon-8-Elite-Extreme-Gen-6-and-Snapdragon-8-Elite-Gen-6-World-s-first-2-nm-chips-that-break-the-5-GHz-barrier.1406070.html"],
-     "checked": "2026-12-21", "notes": "Clock speeds are maximum 'up to' values from press coverage of the Qualcomm announcement; Qualcomm's own spec table could not be opened."},
-    {"id": "snapdragon-8-elite-extreme-gen-6", "vendor": "Qualcomm", "name": "Snapdragon 8 Elite Extreme Gen 6", "soc_models": [], "process_nm": 2,
-     "cores": [{"count": 2, "ghz": 5.0, "cls": "prime"}, {"count": 6, "ghz": 4.0, "cls": "perf"}], "gpu": "Adreno (model not confirmed)", "year": 2026,
-     "sources": ["https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-elite-extreme-gen-6-mobile-platform", "https://www.notebookcheck.net/Qualcomm-intros-Snapdragon-8-Elite-Extreme-Gen-6-and-Snapdragon-8-Elite-Gen-6-World-s-first-2-nm-chips-that-break-the-5-GHz-barrier.1406070.html"],
-     "checked": "2026-12-21", "notes": "Same CPU layout as the non-Extreme chip per press coverage; the Extreme version differs mainly in GPU/AI features."}
-  ],
-  "devices": [
-    {"id": "xiaomi-18-pro", "name": "Xiaomi 18 Pro", "brand": "Xiaomi", "type": "phone", "models": [], "codename": null,
-     "chip": "snapdragon-8-elite-gen-6", "ram_gb": [], "battery_mah": 7000, "year": 2026, "status": "released",
-     "launch": {"date": "2026-09-23", "price_usd": null, "price_note": "Launched in China; not sold officially in the US", "other": null},
-     "sources": ["https://www.gizmochina.com/2026/09/23/xiaomi-18-pro-and-18-pro-max-launched-specs-price/"], "checked": "2026-12-21",
-     "notes": "7,000 mAh is the China version; a pre-launch report says the global version has 6,000 mAh."},
-    {"id": "xiaomi-18-pro-max", "name": "Xiaomi 18 Pro Max", "brand": "Xiaomi", "type": "phone", "models": [], "codename": null,
-     "chip": "snapdragon-8-elite-extreme-gen-6", "ram_gb": [], "battery_mah": 8500, "year": 2026, "status": "released",
-     "launch": {"date": "2026-09-23", "price_usd": null, "price_note": "Launched in China; not sold officially in the US", "other": null},
-     "sources": ["https://www.gizmochina.com/2026/09/23/xiaomi-18-pro-and-18-pro-max-launched-specs-price/"], "checked": "2026-12-21",
-     "notes": "8,500 mAh is the China version; a pre-launch report says the global version has about 7,050 mAh."},
-    {"id": "iqoo-16", "name": "iQOO 16", "brand": "iQOO", "type": "phone", "models": [], "codename": null,
-     "chip": "snapdragon-8-elite-extreme-gen-6", "ram_gb": [], "battery_mah": 8400, "year": 2026, "status": "upcoming",
-     "launch": {"date": "2027-01-07", "price_usd": null, "price_note": "India launch confirmed for 2027-01-07; price not announced", "other": null},
-     "sources": ["https://www.91mobiles.com/hub/iqoo-16-iqoo-16s-india-launch-date/", "https://gadgets.beebom.com/news/iqoo-16-launched-in-china-key-specs-pricing-availability"], "checked": "2026-12-21",
-     "notes": "Launched in China already; 8,400 mAh is the China figure, India spec sheet not yet official."},
-    {"id": "samsung-galaxy-s27-ultra", "name": "Samsung Galaxy S27 Ultra (rumored)", "brand": "Samsung", "type": "phone", "models": [], "codename": null,
-     "chip": "snapdragon-8-elite-extreme-gen-6", "ram_gb": [12, 16], "battery_mah": 5700, "year": 2027, "status": "rumor",
-     "launch": {"date": null, "price_usd": null, "price_note": "Not announced. Press expects early 2027 (January to February).", "other": null},
-     "sources": ["https://www.phonearena.com/galaxy-s27-ultra-release-date-price-features-news", "https://www.sammobile.com/news/galaxy-s27-series-launch-earlier/"], "checked": "2026-12-21",
-     "notes": "RUMOR. Samsung has not announced anything. Battery (5,700 to 6,000 mAh) and chip (Snapdragon or Exynos 2700 by region) are leaks that disagree."}
-  ]
+ "schema": 1,
+ "chips": [
+  {
+   "id": "snapdragon-8-elite-gen-6",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 8 Elite Gen 6",
+   "soc_models": [],
+   "process_nm": 2,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 5.0,
+     "cls": "prime"
+    },
+    {
+     "count": 6,
+     "ghz": 4.0,
+     "cls": "perf"
+    }
+   ],
+   "gpu": "Adreno (model not confirmed)",
+   "year": 2026,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-elite-gen-6-mobile-platform",
+    "https://www.notebookcheck.net/Qualcomm-intros-Snapdragon-8-Elite-Extreme-Gen-6-and-Snapdragon-8-Elite-Gen-6-World-s-first-2-nm-chips-that-break-the-5-GHz-barrier.1406070.html"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Clock speeds are maximum 'up to' values from press coverage of the Qualcomm announcement; Qualcomm's own spec table could not be opened."
+  },
+  {
+   "id": "snapdragon-8-elite-extreme-gen-6",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 8 Elite Extreme Gen 6",
+   "soc_models": [],
+   "process_nm": 2,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 5.0,
+     "cls": "prime"
+    },
+    {
+     "count": 6,
+     "ghz": 4.0,
+     "cls": "perf"
+    }
+   ],
+   "gpu": "Adreno (model not confirmed)",
+   "year": 2026,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-elite-extreme-gen-6-mobile-platform",
+    "https://www.notebookcheck.net/Qualcomm-intros-Snapdragon-8-Elite-Extreme-Gen-6-and-Snapdragon-8-Elite-Gen-6-World-s-first-2-nm-chips-that-break-the-5-GHz-barrier.1406070.html"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Same CPU layout as the non-Extreme chip per press coverage; the Extreme version differs mainly in GPU/AI features."
+  }
+ ],
+ "devices": [
+  {
+   "id": "xiaomi-18-pro",
+   "name": "Xiaomi 18 Pro",
+   "brand": "Xiaomi",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-elite-gen-6",
+   "ram_gb": [],
+   "battery_mah": 7000,
+   "year": 2026,
+   "status": "released",
+   "launch": {
+    "date": "2026-09-23",
+    "price_usd": null,
+    "price_note": "Launched in China; not sold officially in the US",
+    "other": null
+   },
+   "sources": [
+    "https://www.gizmochina.com/2026/09/23/xiaomi-18-pro-and-18-pro-max-launched-specs-price/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "7,000 mAh is the China version; a pre-launch report says the global version has 6,000 mAh."
+  },
+  {
+   "id": "xiaomi-18-pro-max",
+   "name": "Xiaomi 18 Pro Max",
+   "brand": "Xiaomi",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-elite-extreme-gen-6",
+   "ram_gb": [],
+   "battery_mah": 8500,
+   "year": 2026,
+   "status": "released",
+   "launch": {
+    "date": "2026-09-23",
+    "price_usd": null,
+    "price_note": "Launched in China; not sold officially in the US",
+    "other": null
+   },
+   "sources": [
+    "https://www.gizmochina.com/2026/09/23/xiaomi-18-pro-and-18-pro-max-launched-specs-price/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "8,500 mAh is the China version; a pre-launch report says the global version has about 7,050 mAh."
+  },
+  {
+   "id": "iqoo-16",
+   "name": "iQOO 16",
+   "brand": "iQOO",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-elite-extreme-gen-6",
+   "ram_gb": [],
+   "battery_mah": 8400,
+   "year": 2026,
+   "status": "upcoming",
+   "launch": {
+    "date": "2027-01-07",
+    "price_usd": null,
+    "price_note": "India launch confirmed for 2027-01-07; price not announced",
+    "other": null
+   },
+   "sources": [
+    "https://www.91mobiles.com/hub/iqoo-16-iqoo-16s-india-launch-date/",
+    "https://gadgets.beebom.com/news/iqoo-16-launched-in-china-key-specs-pricing-availability"
+   ],
+   "checked": "2026-12-21",
+   "notes": "Launched in China already; 8,400 mAh is the China figure, India spec sheet not yet official."
+  },
+  {
+   "id": "samsung-galaxy-s27-ultra",
+   "name": "Samsung Galaxy S27 Ultra (rumored)",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-elite-extreme-gen-6",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 5700,
+   "year": 2027,
+   "status": "rumor",
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Not announced. Press expects early 2027 (January to February).",
+    "other": null
+   },
+   "sources": [
+    "https://www.phonearena.com/galaxy-s27-ultra-release-date-price-features-news",
+    "https://www.sammobile.com/news/galaxy-s27-series-launch-earlier/"
+   ],
+   "checked": "2026-12-21",
+   "notes": "RUMOR. Samsung has not announced anything. Battery (5,700 to 6,000 mAh) and chip (Snapdragon or Exynos 2700 by region) are leaks that disagree."
+  }
+ ]
 }

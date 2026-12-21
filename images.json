@@ -142,6 +142,104 @@
    "author": "Samsung",
    "page": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S11",
    "file": "https://commons.wikimedia.org/wiki/File:Imgi-17-samsung-galaxy-tab-s11-ultra-galaxy-ai-scaled.webp"
+  },
+  "auto-iphone-17-pro-max": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/IPhone_17_Pro_Vector.svg/500px-IPhone_17_Pro_Vector.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "Rafael Fernandez",
+   "page": "https://en.wikipedia.org/wiki/IPhone_17_Pro",
+   "file": "https://commons.wikimedia.org/wiki/File:IPhone_17_Pro_Vector.svg"
+  },
+  "auto-iphone-air": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/IPhone_Air_Vector.svg/500px-IPhone_Air_Vector.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "Rafael Fernandez",
+   "page": "https://en.wikipedia.org/wiki/IPhone_Air",
+   "file": "https://commons.wikimedia.org/wiki/File:IPhone_Air_Vector.svg"
+  },
+  "auto-oppo-find-x9": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Oppo_Find_X9_Titanium_Grey.jpg/500px-Oppo_Find_X9_Titanium_Grey.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "Leongyy02",
+   "page": "https://en.wikipedia.org/wiki/Oppo_Find_X9",
+   "file": "https://commons.wikimedia.org/wiki/File:Oppo_Find_X9_Titanium_Grey.jpg"
+  },
+  "auto-pixel-9a": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Google_Pixel_9a_%28Peony%29_front.svg/500px-Google_Pixel_9a_%28Peony%29_front.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "DM115Wiki",
+   "page": "https://en.wikipedia.org/wiki/Pixel_9a",
+   "file": "https://commons.wikimedia.org/wiki/File:Google_Pixel_9a_(Peony)_front.svg"
+  },
+  "auto-samsung-galaxy-z-trifold": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/20251209_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_Z_%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%8F%B4%EB%93%9C.jpg/500px-20251209_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_Z_%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%8F%B4%EB%93%9C.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC0",
+   "author": "Striker9498",
+   "page": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_TriFold",
+   "file": "https://commons.wikimedia.org/wiki/File:20251209_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_Z_%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%8F%B4%EB%93%9C.jpg"
+  },
+  "auto-xiaomi-15t": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Xiaomi_15T_Pro_back_Mocha_Gold.jpg/500px-Xiaomi_15T_Pro_back_Mocha_Gold.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "Maksdroider",
+   "page": "https://en.wikipedia.org/wiki/Xiaomi_15T",
+   "file": "https://commons.wikimedia.org/wiki/File:Xiaomi_15T_Pro_back_Mocha_Gold.jpg"
+  },
+  "auto-xiaomi-15t-pro": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Xiaomi_15T_Pro_back_Mocha_Gold.jpg/500px-Xiaomi_15T_Pro_back_Mocha_Gold.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "Maksdroider",
+   "page": "https://en.wikipedia.org/wiki/Xiaomi_15T",
+   "file": "https://commons.wikimedia.org/wiki/File:Xiaomi_15T_Pro_back_Mocha_Gold.jpg"
+  },
+  "auto-xiaomi-17": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Xiaomi_17_Pro_Max.jpg/500px-Xiaomi_17_Pro_Max.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "茅野ふたば",
+   "page": "https://en.wikipedia.org/wiki/Xiaomi_17",
+   "file": "https://commons.wikimedia.org/wiki/File:Xiaomi_17_Pro_Max.jpg"
+  },
+  "auto-xiaomi-17-pro": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Xiaomi_17_Pro_Max.jpg/500px-Xiaomi_17_Pro_Max.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "茅野ふたば",
+   "page": "https://en.wikipedia.org/wiki/Xiaomi_17_Pro",
+   "file": "https://commons.wikimedia.org/wiki/File:Xiaomi_17_Pro_Max.jpg"
+  },
+  "auto-xiaomi-17-pro-max": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Xiaomi_17_Pro_Max.jpg/500px-Xiaomi_17_Pro_Max.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "茅野ふたば",
+   "page": "https://en.wikipedia.org/wiki/Xiaomi_17_Pro",
+   "file": "https://commons.wikimedia.org/wiki/File:Xiaomi_17_Pro_Max.jpg"
+  },
+  "auto-iphone-18-pro-max": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/IPhone_18_Pro_Vector.svg/500px-IPhone_18_Pro_Vector.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "Rafael Fernandez",
+   "page": "https://en.wikipedia.org/wiki/IPhone_18_Pro",
+   "file": "https://commons.wikimedia.org/wiki/File:IPhone_18_Pro_Vector.svg"
+  },
+  "auto-leica-leitzphone-powered-by-xiaomi": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Xiaomi_17_Pro_Max.jpg/500px-Xiaomi_17_Pro_Max.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "茅野ふたば",
+   "page": "https://en.wikipedia.org/wiki/Xiaomi_17",
+   "file": "https://commons.wikimedia.org/wiki/File:Xiaomi_17_Pro_Max.jpg"
+  },
+  "auto-pixel-10a": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Google_Pixel_10a_%28Lavender%2C_front%29.svg/500px-Google_Pixel_10a_%28Lavender%2C_front%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "Mliu92",
+   "page": "https://en.wikipedia.org/wiki/Pixel_10a",
+   "file": "https://commons.wikimedia.org/wiki/File:Google_Pixel_10a_(Lavender,_front).svg"
+  },
+  "auto-pixel-11-pro-fold": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Pixel_wordmark.svg/500px-Pixel_wordmark.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "license": "Public domain",
+   "author": "Google",
+   "page": "https://en.wikipedia.org/wiki/Pixel_11_Pro_Fold",
+   "file": "https://commons.wikimedia.org/wiki/File:Pixel_wordmark.svg"
   }
  },
  "none": {
@@ -174,6 +272,11 @@
   "samsung-galaxy-z-fold7": "2026-12-21",
   "samsung-galaxy-z-flip7": "2026-12-21",
   "xiaomi-18-pro": "2026-12-21",
-  "xiaomi-18-pro-max": "2026-12-21"
+  "xiaomi-18-pro-max": "2026-12-21",
+  "auto-infinix-note-60": "2026-12-21",
+  "iqoo-16": "2026-12-21",
+  "samsung-galaxy-s27-ultra": "2026-12-21",
+  "auto-motorola-signature-27": "2026-12-21",
+  "auto-oppo-find-n6": "2026-12-21"
  }
 }
