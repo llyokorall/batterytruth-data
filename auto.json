@@ -325,6 +325,1571 @@
    ],
    "checked": "2026-12-21",
    "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-honor-x9b",
+   "name": "Honor X9b",
+   "brand": "Honor",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-6-gen-1",
+   "ram_gb": [
+    12,
+    20
+   ],
+   "battery_mah": 5800,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Honor_X9b"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-huawei-mate-x3",
+   "name": "Huawei Mate X3",
+   "brand": "Huawei",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-plus-gen-1",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 4800,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-03-23",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Huawei_Mate_X3"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-huawei-nova-y91",
+   "name": "Huawei Nova Y91",
+   "brand": "Huawei",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-680",
+   "ram_gb": [
+    6,
+    8
+   ],
+   "battery_mah": 7000,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-04-17",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Huawei_Nova_Y91"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-iqoo-neo9",
+   "name": "IQOO Neo9",
+   "brand": "IQOO",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-2",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 5160,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-12-30",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/IQOO_Neo9"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-nio-phone",
+   "name": "NIO Phone",
+   "brand": "NIO",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-2",
+   "ram_gb": [],
+   "battery_mah": 5200,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-09-21",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/NIO_Phone"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-nokia-g310",
+   "name": "Nokia G310",
+   "brand": "Nokia",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-480",
+   "ram_gb": [
+    4
+   ],
+   "battery_mah": 5000,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-08-24",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Nokia_G310"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-oneplus-11",
+   "name": "OnePlus 11",
+   "brand": "OnePlus",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-2",
+   "ram_gb": [
+    8,
+    12,
+    16
+   ],
+   "battery_mah": 5000,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-01-09",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/OnePlus_11"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-oneplus-nord-3-5g",
+   "name": "OnePlus Nord 3 5G",
+   "brand": "OnePlus",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-9000",
+   "ram_gb": [
+    8,
+    12,
+    16
+   ],
+   "battery_mah": 5000,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-07-05",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/OnePlus_Nord_3_5G"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-oneplus-open",
+   "name": "OnePlus Open",
+   "brand": "OnePlus",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-2",
+   "ram_gb": [
+    16
+   ],
+   "battery_mah": 4805,
+   "year": null,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/OnePlus_Open"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-oppo-a18",
+   "name": "Oppo A18",
+   "brand": "Oppo",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "helio-g85",
+   "ram_gb": [],
+   "battery_mah": 5000,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-09-04",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oppo_A18"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-oppo-a79-5g",
+   "name": "Oppo A79 5G",
+   "brand": "Oppo",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-6020",
+   "ram_gb": [
+    4,
+    8,
+    12
+   ],
+   "battery_mah": 5000,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-10-27",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oppo_A79_5G"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-pixel-7a",
+   "name": "Pixel 7a",
+   "brand": "Pixel",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "google-tensor-g2",
+   "ram_gb": [],
+   "battery_mah": 4385,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-05-10",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pixel_7a"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-samsung-galaxy-a25-5g",
+   "name": "Samsung Galaxy A25 5G",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "exynos-1280",
+   "ram_gb": [],
+   "battery_mah": 5000,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-12-16",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samsung_Galaxy_A25_5G"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-samsung-galaxy-m14-5g",
+   "name": "Samsung Galaxy M14 5G",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "exynos-1330",
+   "ram_gb": [],
+   "battery_mah": 6000,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-04-17",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samsung_Galaxy_M14_5G"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-samsung-galaxy-m34-5g",
+   "name": "Samsung Galaxy M34 5G",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "exynos-1280",
+   "ram_gb": [
+    6,
+    8
+   ],
+   "battery_mah": null,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-07-07",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samsung_Galaxy_M34_5G"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-samsung-galaxy-m54-5g",
+   "name": "Samsung Galaxy M54 5G",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "exynos-1380",
+   "ram_gb": [],
+   "battery_mah": 6000,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-03-22",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samsung_Galaxy_M54_5G"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-samsung-galaxy-z-flip-5",
+   "name": "Samsung Galaxy Z Flip 5",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-2",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": 3700,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-08-11",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Flip_5"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-tecno-phantom-v-flip",
+   "name": "Tecno Phantom V Flip",
+   "brand": "Tecno",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-8050",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": null,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-09-24",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tecno_Phantom_V_Flip"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-vivo-x-flip",
+   "name": "Vivo X Flip",
+   "brand": "Vivo",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-plus-gen-1",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 4400,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-04-28",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vivo_X_Flip"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-xiaomi-13t-pro",
+   "name": "Xiaomi 13T Pro",
+   "brand": "Xiaomi",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-9200-plus",
+   "ram_gb": [],
+   "battery_mah": 5000,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-09-26",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Xiaomi_13T_Pro"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-xiaomi-civi-3",
+   "name": "Xiaomi Civi 3",
+   "brand": "Xiaomi",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-8200",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 4500,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-05-25",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Xiaomi_Civi_3"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-xiaomi-mix-fold-3",
+   "name": "Xiaomi Mix Fold 3",
+   "brand": "Xiaomi",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-2",
+   "ram_gb": [],
+   "battery_mah": 4800,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-08-14",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Xiaomi_Mix_Fold_3"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-honor-gt",
+   "name": "Honor GT",
+   "brand": "Honor",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-3",
+   "ram_gb": [],
+   "battery_mah": 5300,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2024-12-17",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Honor_GT"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-huawei-nova-12i",
+   "name": "Huawei Nova 12i",
+   "brand": "Huawei",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-680",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": 5000,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2024-03-19",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Huawei_Nova_12i"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-infinix-gt-20-pro",
+   "name": "Infinix GT 20 Pro",
+   "brand": "Infinix",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-8200",
+   "ram_gb": [
+    8,
+    12
+   ],
+   "battery_mah": null,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2024-04-28",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Infinix_GT_20_Pro"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-motorola-edge-50-fusion",
+   "name": "Motorola Edge 50 Fusion",
+   "brand": "Motorola",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-7s-gen-2",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 5000,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2024-05-15",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Motorola_Edge_50_Fusion"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-motorola-edge-50-neo",
+   "name": "Motorola Edge 50 Neo",
+   "brand": "Motorola",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-7300",
+   "ram_gb": [
+    8,
+    12
+   ],
+   "battery_mah": 4310,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Motorola_Edge_50_Neo"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-motorola-razr-50",
+   "name": "Motorola Razr 50",
+   "brand": "Motorola",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-7300x",
+   "ram_gb": [
+    8,
+    12
+   ],
+   "battery_mah": 4200,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2024-06-25",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Motorola_Razr_50"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-oneplus-nord-ce4",
+   "name": "OnePlus Nord CE4",
+   "brand": "OnePlus",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-7-gen-3",
+   "ram_gb": [
+    8,
+    12
+   ],
+   "battery_mah": 5500,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2024-04-01",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/OnePlus_Nord_CE4"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-oneplus-nord-ce4-lite",
+   "name": "OnePlus Nord CE4 Lite",
+   "brand": "OnePlus",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-695",
+   "ram_gb": [],
+   "battery_mah": 5110,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2024-03-14",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/OnePlus_Nord_CE4_Lite"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-pixel-8a",
+   "name": "Pixel 8a",
+   "brand": "Pixel",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "google-tensor-g3",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": null,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2024-05-14",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pixel_8a"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-poco-m6-pro",
+   "name": "Poco M6 Pro",
+   "brand": "Poco",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "helio-g99",
+   "ram_gb": [
+    8,
+    12
+   ],
+   "battery_mah": null,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2024-01-12",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Poco_M6_Pro"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-poco-m7-pro-5g",
+   "name": "Poco M7 Pro 5G",
+   "brand": "Poco",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-7025",
+   "ram_gb": [
+    8,
+    12
+   ],
+   "battery_mah": 5110,
+   "year": null,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Poco_M7_Pro_5G"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-redmi-a3",
+   "name": "Redmi A3",
+   "brand": "Redmi",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "helio-g36",
+   "ram_gb": [
+    2,
+    3,
+    4,
+    6
+   ],
+   "battery_mah": 5000,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2024-02-14",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Redmi_A3"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-rog-phone-8",
+   "name": "ROG Phone 8",
+   "brand": "ROG",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-3",
+   "ram_gb": [],
+   "battery_mah": 5500,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2024-01-18",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/ROG_Phone_8"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-samsung-galaxy-a35-5g",
+   "name": "Samsung Galaxy A35 5G",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "exynos-1380",
+   "ram_gb": [],
+   "battery_mah": 5000,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2024-03-15",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samsung_Galaxy_A35_5G"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-xiaomi-mix-fold-4",
+   "name": "Xiaomi Mix Fold 4",
+   "brand": "Xiaomi",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-3",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": 5100,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Xiaomi_Mix_Fold_4"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-moto-g06",
+   "name": "Moto G06",
+   "brand": "Moto",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "helio-g81",
+   "ram_gb": [
+    4,
+    8
+   ],
+   "battery_mah": 5200,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2025-09-23",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Moto_G06"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-motorola-edge-60-pro",
+   "name": "Motorola Edge 60 Pro",
+   "brand": "Motorola",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-8350",
+   "ram_gb": [],
+   "battery_mah": 6000,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2025-04-30",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Motorola_Edge_60_Pro"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-oppo-a5-2025",
+   "name": "Oppo A5 (2025)",
+   "brand": "Oppo",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-6300",
+   "ram_gb": [
+    4,
+    6,
+    8
+   ],
+   "battery_mah": 6000,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2025-05-15",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oppo_A5_%282025%29"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-tecno-spark-40c",
+   "name": "Tecno Spark 40C",
+   "brand": "Tecno",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "helio-g81",
+   "ram_gb": [
+    4,
+    8
+   ],
+   "battery_mah": null,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tecno_Spark_40C"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-vivo-v50",
+   "name": "Vivo V50",
+   "brand": "Vivo",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-7-gen-3",
+   "ram_gb": [
+    8,
+    12
+   ],
+   "battery_mah": 6000,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2025-02-17",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vivo_V50"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-vivo-y29",
+   "name": "Vivo Y29",
+   "brand": "Vivo",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-685",
+   "ram_gb": [
+    6,
+    8
+   ],
+   "battery_mah": 6500,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2025-02-24",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vivo_Y29"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-vivo-y400",
+   "name": "Vivo Y400",
+   "brand": "Vivo",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-4-gen-2",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": null,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2025-08-04",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vivo_Y400"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-zinwa-q25",
+   "name": "Zinwa Q25",
+   "brand": "Zinwa",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "helio-g99",
+   "ram_gb": [
+    12
+   ],
+   "battery_mah": 3000,
+   "year": 2025,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zinwa_Q25"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-oppo-find-n6",
+   "name": "Oppo Find N6",
+   "brand": "Oppo",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-elite",
+   "ram_gb": [
+    16
+   ],
+   "battery_mah": 6000,
+   "year": 2026,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oppo_Find_N6"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-oppo-reno15",
+   "name": "Oppo Reno15",
+   "brand": "Oppo",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-7-gen-4",
+   "ram_gb": [],
+   "battery_mah": 6500,
+   "year": 2026,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oppo_Reno15"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-pixel-10a",
+   "name": "Pixel 10a",
+   "brand": "Pixel",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "google-tensor-g4",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": null,
+   "year": 2026,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2026-03-05",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pixel_10a"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-pixel-11-pro-fold",
+   "name": "Pixel 11 Pro Fold",
+   "brand": "Pixel",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "google-tensor-g6",
+   "ram_gb": [],
+   "battery_mah": 4806,
+   "year": 2026,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2026-08-20",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pixel_11_Pro_Fold"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-samsung-galaxy-a18",
+   "name": "Samsung Galaxy A18",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "helio-g99",
+   "ram_gb": [],
+   "battery_mah": 5000,
+   "year": 2026,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2026-09-15",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samsung_Galaxy_A18"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-samsung-galaxy-a37-5g",
+   "name": "Samsung Galaxy A37 5G",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "exynos-1480",
+   "ram_gb": [
+    6,
+    8,
+    12
+   ],
+   "battery_mah": null,
+   "year": 2026,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2026-03-25",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samsung_Galaxy_A37_5G"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-samsung-galaxy-z-fold-8",
+   "name": "Samsung Galaxy Z Fold 8",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-elite",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": null,
+   "year": 2026,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2026-08-07",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Fold_8"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-tecno-camon-50",
+   "name": "Tecno Camon 50",
+   "brand": "Tecno",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "helio-g200",
+   "ram_gb": [
+    8,
+    12
+   ],
+   "battery_mah": 6150,
+   "year": 2026,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Tecno_Camon_50"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-oneplus-pad",
+   "name": "OnePlus Pad",
+   "brand": "OnePlus",
+   "type": "tablet",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-9000",
+   "ram_gb": [],
+   "battery_mah": 9510,
+   "year": null,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/OnePlus_Pad"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-redmi-pad-se",
+   "name": "Redmi Pad SE",
+   "brand": "Redmi",
+   "type": "tablet",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-680",
+   "ram_gb": [
+    4,
+    6,
+    8
+   ],
+   "battery_mah": 8000,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Redmi_Pad_SE"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-oneplus-pad-2",
+   "name": "OnePlus Pad 2",
+   "brand": "OnePlus",
+   "type": "tablet",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-3",
+   "ram_gb": [],
+   "battery_mah": 9510,
+   "year": null,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/OnePlus_Pad_2"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-oppo-pad-neo",
+   "name": "Oppo Pad Neo",
+   "brand": "Oppo",
+   "type": "tablet",
+   "models": [],
+   "codename": null,
+   "chip": "helio-g99",
+   "ram_gb": [
+    6,
+    8
+   ],
+   "battery_mah": null,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2024-01-16",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Oppo_Pad_Neo"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-samsung-galaxy-tab-s12",
+   "name": "Samsung Galaxy Tab S12",
+   "brand": "Samsung",
+   "type": "tablet",
+   "models": [],
+   "codename": null,
+   "chip": "dimensity-9500",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": null,
+   "year": 2026,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2026-10-07",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S12"
+   ],
+   "checked": "2026-12-25",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
   }
  ]
 }

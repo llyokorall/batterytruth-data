@@ -48,6 +48,13 @@ for dv in todo:
             "keywords": dv["name"], "page_size": "20", "target_currency": "USD", "target_language": "EN", "ship_to_country": "US"})
         prods = (r.get("aliexpress_affiliate_product_query_response", {}).get("resp_result", {})
                  .get("result", {}).get("products", {}).get("product", []))
+        if not prods and not globals().get("_told"):  # in lý do một lần (mã lỗi, không in khoá)
+            _told = True
+            er = r.get("error_response") or {}
+            rr = r.get("aliexpress_affiliate_product_query_response", {}).get("resp_result", {})
+            print("AliExpress: không có sản phẩm cho", dv["name"], "| error:", er.get("code"), er.get("sub_code") or er.get("msg"), "| resp:", rr.get("resp_code"), rr.get("resp_msg"))
+        elif prods and not globals().get("_shops"):
+            _shops = True; print("AliExpress: ví dụ cửa hàng:", [p.get("shop_name", "")[:40] for p in prods[:5]])
         want = norm(dv["name"])
         for p in prods:
             shop, title, img = p.get("shop_name", ""), p.get("product_title", ""), p.get("product_main_image_url", "")

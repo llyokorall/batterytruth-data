@@ -1,0 +1,1940 @@
+{
+ "schema": 1,
+ "note": "Chip tầm trung/phổ thông thêm 25/12/2026 để máy phổ biến có chip. Nguồn chính thức của hãng chip; chỗ hãng không ghi xung từng cụm thì lấy Wikipedia (ghi trong note).",
+ "chips": [
+  {
+   "id": "snapdragon-4-gen-2",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 4 Gen 2",
+   "soc_models": [
+    "SM4450"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.3,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno",
+   "year": 2023,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/4-series/snapdragon-4-gen-2-mobile-platform"
+   ],
+   "checked": "2026-12-25",
+   "note": "Brief: also a 2.4 GHz version; value is the standard version."
+  },
+  {
+   "id": "snapdragon-4-gen-4",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 4 Gen 4",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.3,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno",
+   "year": 2025,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/4-series/snapdragon-4-gen-4-mobile-platform"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "snapdragon-4s-gen-2",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 4s Gen 2",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.0,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno",
+   "year": 2024,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/4-series/snapdragon-4s-gen-2-mobile-platform"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "snapdragon-6-gen-3",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 6 Gen 3",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 4,
+     "ghz": 2.4,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno",
+   "year": 2024,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/6-series/snapdragon-6-gen-3-mobile-platform"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "snapdragon-6-gen-4",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 6 Gen 4",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 2.3,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.2,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno",
+   "year": 2025,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/6-series/snapdragon-6-gen-4-mobile-platform"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "snapdragon-7-gen-3",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 7 Gen 3",
+   "soc_models": [
+    "SM7550"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 2.63,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.4,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno",
+   "year": 2023,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/7-series/snapdragon-7-gen-3-mobile-platform"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "snapdragon-7-gen-4",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 7 Gen 4",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 2.8,
+     "cls": "prime"
+    },
+    {
+     "count": 4,
+     "ghz": 2.4,
+     "cls": "perf"
+    },
+    {
+     "count": 3,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno",
+   "year": 2025,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/7-series/snapdragon-7-gen-4-mobile-platform"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "snapdragon-7s-gen-4",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 7s Gen 4",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 2.7,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.4,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno",
+   "year": 2025,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/7-series/snapdragon-7s-gen-4-mobile-platform"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "snapdragon-7-plus-gen-2",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 7+ Gen 2",
+   "soc_models": [
+    "SM7475"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 2.91,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.49,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno",
+   "year": 2023,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/7-series/snapdragon-7-plus-gen-2-mobile-platform"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "snapdragon-8-gen-2",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 8 Gen 2",
+   "soc_models": [
+    "SM8550"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.36,
+     "cls": "prime"
+    },
+    {
+     "count": 4,
+     "ghz": 2.8,
+     "cls": "perf"
+    },
+    {
+     "count": 3,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno",
+   "year": 2022,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-gen-2-mobile-platform"
+   ],
+   "checked": "2026-12-25",
+   "note": "Brief: 3.36 GHz is the top bin (footnote); most phones run 3.2 GHz."
+  },
+  {
+   "id": "snapdragon-8-gen-5",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 8 Gen 5",
+   "soc_models": [],
+   "process_nm": 3,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 3.8,
+     "cls": "prime"
+    },
+    {
+     "count": 6,
+     "ghz": 3.32,
+     "cls": "perf"
+    }
+   ],
+   "gpu": "Adreno",
+   "year": 2025,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-gen-5-mobile-platform"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "snapdragon-4-gen-1",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 4 Gen 1",
+   "soc_models": [
+    "SM4375"
+   ],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.0,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 619",
+   "year": 2022,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/4-series/snapdragon-4-gen-1-mobile-platform",
+    "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Official page/brief gives only the peak clock; per-cluster clocks from Wikipedia (matches the official peak)."
+  },
+  {
+   "id": "snapdragon-480",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 480",
+   "soc_models": [
+    "SM4350"
+   ],
+   "process_nm": 8,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.0,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 619",
+   "year": 2021,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/4-series/snapdragon-480-5g-mobile-platform",
+    "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Official page/brief gives only the peak clock; per-cluster clocks from Wikipedia (matches the official peak)."
+  },
+  {
+   "id": "snapdragon-6-gen-1",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 6 Gen 1",
+   "soc_models": [
+    "SM6450"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 4,
+     "ghz": 2.2,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 710",
+   "year": 2022,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/6-series/snapdragon-6-gen-1-mobile-platform",
+    "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Official page/brief gives only the peak clock; per-cluster clocks from Wikipedia (matches the official peak)."
+  },
+  {
+   "id": "snapdragon-6s-gen-3",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 6s Gen 3",
+   "soc_models": [],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.3,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 619",
+   "year": 2024,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/6-series/snapdragon-6s-gen-3-mobile-platform",
+    "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Official page/brief gives only the peak clock; per-cluster clocks from Wikipedia (matches the official peak)."
+  },
+  {
+   "id": "snapdragon-695",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 695",
+   "soc_models": [
+    "SM6375"
+   ],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.2,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 619",
+   "year": 2021,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/6-series/snapdragon-695-5g-mobile-platform",
+    "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Official page/brief gives only the peak clock; per-cluster clocks from Wikipedia (matches the official peak)."
+  },
+  {
+   "id": "snapdragon-685",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 685",
+   "soc_models": [],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 4,
+     "ghz": 2.8,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.9,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 610",
+   "year": 2023,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/6-series/snapdragon-685-4g-mobile-platform",
+    "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Official page/brief gives only the peak clock; per-cluster clocks from Wikipedia (matches the official peak)."
+  },
+  {
+   "id": "snapdragon-680",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 680",
+   "soc_models": [
+    "SM6225"
+   ],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 4,
+     "ghz": 2.4,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.9,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 610",
+   "year": 2021,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/6-series/snapdragon-680-4g-mobile-platform",
+    "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Official page/brief gives only the peak clock; per-cluster clocks from Wikipedia (matches the official peak)."
+  },
+  {
+   "id": "snapdragon-7-gen-1",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 7 Gen 1",
+   "soc_models": [
+    "SM7450"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 2.4,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.36,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 644",
+   "year": 2022,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/7-series/snapdragon-7-gen-1-mobile-platform",
+    "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Official page/brief gives only the peak clock; per-cluster clocks from Wikipedia (matches the official peak). Brief also lists a 2.5 GHz version."
+  },
+  {
+   "id": "snapdragon-778g",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 778G",
+   "soc_models": [
+    "SM7325"
+   ],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 2.4,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.4,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 642L",
+   "year": 2021,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/7-series/snapdragon-778g-5g-mobile-platform",
+    "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Official page/brief gives only the peak clock; per-cluster clocks from Wikipedia (matches the official peak)."
+  },
+  {
+   "id": "snapdragon-778g-plus",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 778G+",
+   "soc_models": [],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 2.5,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.4,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 642L",
+   "year": 2021,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/7-series/snapdragon-778g-plus-5g-mobile-platform",
+    "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Official page/brief gives only the peak clock; per-cluster clocks from Wikipedia (matches the official peak)."
+  },
+  {
+   "id": "snapdragon-8-gen-1",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 8 Gen 1",
+   "soc_models": [
+    "SM8450"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.0,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.5,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 730",
+   "year": 2021,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-8-gen-1-mobile-platform",
+    "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Official page/brief gives only the peak clock; per-cluster clocks from Wikipedia (matches the official peak)."
+  },
+  {
+   "id": "snapdragon-888",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 888",
+   "soc_models": [
+    "SM8350"
+   ],
+   "process_nm": 5,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 2.84,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.42,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 660",
+   "year": 2020,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-888-5g-mobile-platform",
+    "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Official page/brief gives only the peak clock; per-cluster clocks from Wikipedia (matches the official peak)."
+  },
+  {
+   "id": "snapdragon-870",
+   "vendor": "Qualcomm",
+   "name": "Snapdragon 870",
+   "soc_models": [],
+   "process_nm": 7,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.2,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.42,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Adreno 650",
+   "year": 2021,
+   "sources": [
+    "https://www.qualcomm.com/smartphones/products/8-series/snapdragon-870-5g-mobile-platform",
+    "https://en.wikipedia.org/wiki/List_of_Qualcomm_Snapdragon_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Official page/brief gives only the peak clock; per-cluster clocks from Wikipedia (matches the official peak)."
+  },
+  {
+   "id": "dimensity-6020",
+   "vendor": "MediaTek",
+   "name": "Dimensity 6020",
+   "soc_models": [],
+   "process_nm": 7,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.2,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G57 MC2",
+   "year": 2023,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-6020"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dimensity-6080",
+   "vendor": "MediaTek",
+   "name": "Dimensity 6080",
+   "soc_models": [],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.4,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G57 MC2",
+   "year": 2023,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-6080"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dimensity-6100-plus",
+   "vendor": "MediaTek",
+   "name": "Dimensity 6100+",
+   "soc_models": [],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.2,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G57 MC2",
+   "year": 2023,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-6100plus"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dimensity-6300",
+   "vendor": "MediaTek",
+   "name": "Dimensity 6300",
+   "soc_models": [],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.4,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G57 MC2",
+   "year": 2024,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-6300"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dimensity-6400",
+   "vendor": "MediaTek",
+   "name": "Dimensity 6400",
+   "soc_models": [],
+   "process_nm": null,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.5,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G57 MC2",
+   "year": 2025,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-6400"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dimensity-7020",
+   "vendor": "MediaTek",
+   "name": "Dimensity 7020",
+   "soc_models": [],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.2,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "IMG BXM-8-256",
+   "year": 2023,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-7020",
+    "https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Clocks from MediaTek; 2+6 core split from Wikipedia."
+  },
+  {
+   "id": "dimensity-7025",
+   "vendor": "MediaTek",
+   "name": "Dimensity 7025",
+   "soc_models": [],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.5,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "IMG BXM-8-256",
+   "year": 2023,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-7025",
+    "https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dimensity-7030",
+   "vendor": "MediaTek",
+   "name": "Dimensity 7030",
+   "soc_models": [],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.5,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G610 MC3",
+   "year": 2023,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-7030",
+    "https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dimensity-7200",
+   "vendor": "MediaTek",
+   "name": "Dimensity 7200",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.8,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G610 MC4",
+   "year": 2023,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-7200",
+    "https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "A510 clock from Wikipedia."
+  },
+  {
+   "id": "dimensity-7300",
+   "vendor": "MediaTek",
+   "name": "Dimensity 7300",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 4,
+     "ghz": 2.5,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G615 MC2",
+   "year": 2024,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-7300",
+    "https://motorolanews.com/new-motorola-razr-family-2024/"
+   ],
+   "checked": "2026-12-25",
+   "note": "A55 clock as for the same-silicon Dimensity 7300X."
+  },
+  {
+   "id": "dimensity-7350",
+   "vendor": "MediaTek",
+   "name": "Dimensity 7350",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 3.0,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G610 MC4",
+   "year": 2024,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-7350",
+    "https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "A510 clock from Wikipedia."
+  },
+  {
+   "id": "dimensity-8020",
+   "vendor": "MediaTek",
+   "name": "Dimensity 8020",
+   "soc_models": [],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 4,
+     "ghz": 2.6,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G77 MC9",
+   "year": 2023,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-8020"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dimensity-8050",
+   "vendor": "MediaTek",
+   "name": "Dimensity 8050",
+   "soc_models": [],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.0,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.6,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G77 MC9",
+   "year": 2023,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-8050"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dimensity-8100",
+   "vendor": "MediaTek",
+   "name": "Dimensity 8100",
+   "soc_models": [],
+   "process_nm": 5,
+   "cores": [
+    {
+     "count": 4,
+     "ghz": 2.85,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G610 MC6",
+   "year": 2022,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-8100"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dimensity-8200",
+   "vendor": "MediaTek",
+   "name": "Dimensity 8200",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.1,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 3.0,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G610 MC6",
+   "year": 2022,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-8200"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dimensity-8250",
+   "vendor": "MediaTek",
+   "name": "Dimensity 8250",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.1,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 3.0,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G610 MC6",
+   "year": 2024,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-8250"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dimensity-8300",
+   "vendor": "MediaTek",
+   "name": "Dimensity 8300",
+   "soc_models": [
+    "MT6897"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.35,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 3.2,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.2,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G615 MC6",
+   "year": 2023,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-8300",
+    "https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Core types from MediaTek; clocks from Wikipedia."
+  },
+  {
+   "id": "dimensity-8350",
+   "vendor": "MediaTek",
+   "name": "Dimensity 8350",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.35,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 3.2,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.2,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G615 MC6",
+   "year": 2024,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-8350",
+    "https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "MediaTek gives 3.35 GHz peak; same MT6897 silicon as Dimensity 8300 (Wikipedia), other clocks as 8300."
+  },
+  {
+   "id": "dimensity-8400",
+   "vendor": "MediaTek",
+   "name": "Dimensity 8400",
+   "soc_models": [
+    "MT6899"
+   ],
+   "process_nm": null,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.25,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 3.0,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.1,
+     "cls": "perf"
+    }
+   ],
+   "gpu": "Arm Mali-G720 MC7",
+   "year": 2024,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-8400",
+    "https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "All big cores (Cortex-A725). Clocks from Wikipedia."
+  },
+  {
+   "id": "dimensity-8450",
+   "vendor": "MediaTek",
+   "name": "Dimensity 8450",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.25,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 3.0,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.1,
+     "cls": "perf"
+    }
+   ],
+   "gpu": "Arm Mali-G720 MC7",
+   "year": 2025,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-8450",
+    "https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Same MT6899 silicon as Dimensity 8400 (Wikipedia); clocks as 8400."
+  },
+  {
+   "id": "dimensity-9000",
+   "vendor": "MediaTek",
+   "name": "Dimensity 9000",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.05,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.85,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G710 MC10",
+   "year": 2021,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9000"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dimensity-9200",
+   "vendor": "MediaTek",
+   "name": "Dimensity 9200",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.05,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.85,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Immortalis-G715",
+   "year": 2022,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9200"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dimensity-9200-plus",
+   "vendor": "MediaTek",
+   "name": "Dimensity 9200+",
+   "soc_models": [],
+   "process_nm": null,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.35,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 3.0,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Immortalis-G715",
+   "year": 2023,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9200plus"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "dimensity-9300-plus",
+   "vendor": "MediaTek",
+   "name": "Dimensity 9300+",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.4,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.85,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.0,
+     "cls": "perf"
+    }
+   ],
+   "gpu": "Arm Immortalis-G720 MC12",
+   "year": 2024,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9300-plus"
+   ],
+   "checked": "2026-12-25",
+   "note": "All big cores (X4 + A720)."
+  },
+  {
+   "id": "dimensity-9400e",
+   "vendor": "MediaTek",
+   "name": "Dimensity 9400e",
+   "soc_models": [],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.4,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 2.85,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.0,
+     "cls": "perf"
+    }
+   ],
+   "gpu": "Arm Immortalis-G720 MC12",
+   "year": 2025,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9400e"
+   ],
+   "checked": "2026-12-25",
+   "note": "All big cores (X4 + A720)."
+  },
+  {
+   "id": "dimensity-9500",
+   "vendor": "MediaTek",
+   "name": "Dimensity 9500",
+   "soc_models": [
+    "MT6993"
+   ],
+   "process_nm": null,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": null,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": null,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": null,
+     "cls": "perf"
+    }
+   ],
+   "gpu": "Arm Mali-G1 Ultra MC12",
+   "year": 2025,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-dimensity-9500"
+   ],
+   "checked": "2026-12-25",
+   "note": "MediaTek does not list clocks: no score until confirmed."
+  },
+  {
+   "id": "helio-g35",
+   "vendor": "MediaTek",
+   "name": "Helio G35",
+   "soc_models": [
+    "MT6765"
+   ],
+   "process_nm": 12,
+   "cores": [
+    {
+     "count": 4,
+     "ghz": 2.3,
+     "cls": "eff"
+    },
+    {
+     "count": 4,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "IMG PowerVR GE8320",
+   "year": 2020,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-helio-g35",
+    "https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Octa Cortex-A53; second cluster clock from Wikipedia."
+  },
+  {
+   "id": "helio-g36",
+   "vendor": "MediaTek",
+   "name": "Helio G36",
+   "soc_models": [],
+   "process_nm": 12,
+   "cores": [
+    {
+     "count": 4,
+     "ghz": 2.2,
+     "cls": "eff"
+    },
+    {
+     "count": 4,
+     "ghz": 1.6,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "IMG PowerVR GE8320",
+   "year": 2023,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-helio-g36",
+    "https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Octa Cortex-A53; second cluster clock from Wikipedia."
+  },
+  {
+   "id": "helio-g81",
+   "vendor": "MediaTek",
+   "name": "Helio G81",
+   "soc_models": [],
+   "process_nm": null,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.0,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 1.7,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G52 MC2",
+   "year": 2024,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-helio-g81",
+    "https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Clocks from MediaTek; 2+6 core split from Wikipedia."
+  },
+  {
+   "id": "helio-g85",
+   "vendor": "MediaTek",
+   "name": "Helio G85",
+   "soc_models": [],
+   "process_nm": null,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.0,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 1.8,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G52 MC2",
+   "year": 2020,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-helio-g85",
+    "https://en.wikipedia.org/wiki/List_of_MediaTek_systems_on_chips"
+   ],
+   "checked": "2026-12-25",
+   "note": "Clocks from MediaTek; 2+6 core split from Wikipedia."
+  },
+  {
+   "id": "helio-g88",
+   "vendor": "MediaTek",
+   "name": "Helio G88",
+   "soc_models": [
+    "MT6769H"
+   ],
+   "process_nm": null,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.0,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": null,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G52 MC2",
+   "year": 2021,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-helio-g88"
+   ],
+   "checked": "2026-12-25",
+   "note": "A55 clock not published: no score."
+  },
+  {
+   "id": "helio-g91",
+   "vendor": "MediaTek",
+   "name": "Helio G91",
+   "soc_models": [],
+   "process_nm": null,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.0,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": null,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G52 MC2",
+   "year": 2024,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-helio-g91"
+   ],
+   "checked": "2026-12-25",
+   "note": "A55 clock not published: no score."
+  },
+  {
+   "id": "helio-g92",
+   "vendor": "MediaTek",
+   "name": "Helio G92",
+   "soc_models": [],
+   "process_nm": null,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.0,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": null,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G52 MC2",
+   "year": 2024,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-helio-g92"
+   ],
+   "checked": "2026-12-25",
+   "note": "A55 clock not published: no score."
+  },
+  {
+   "id": "helio-g96",
+   "vendor": "MediaTek",
+   "name": "Helio G96",
+   "soc_models": [],
+   "process_nm": null,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.05,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": null,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G57 MC2",
+   "year": 2021,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-helio-g96"
+   ],
+   "checked": "2026-12-25",
+   "note": "A55 clock not published: no score."
+  },
+  {
+   "id": "helio-g99",
+   "vendor": "MediaTek",
+   "name": "Helio G99",
+   "soc_models": [],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.2,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G57 MC2",
+   "year": 2022,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-helio-g99"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "helio-g100",
+   "vendor": "MediaTek",
+   "name": "Helio G100",
+   "soc_models": [],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.2,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G57 MC2",
+   "year": 2024,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-helio-g100"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "helio-g200",
+   "vendor": "MediaTek",
+   "name": "Helio G200",
+   "soc_models": [],
+   "process_nm": 6,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.2,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G57 MC2",
+   "year": 2025,
+   "sources": [
+    "https://www.mediatek.com/products/smartphones/mediatek-helio-g200"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "exynos-1280",
+   "vendor": "Samsung",
+   "name": "Exynos 1280",
+   "soc_models": [
+    "S5E8825"
+   ],
+   "process_nm": 5,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": 2.4,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G68 MP4",
+   "year": 2022,
+   "sources": [
+    "https://semiconductor.samsung.com/processor/mobile-processor/exynos-1280/"
+   ],
+   "checked": "2026-12-25"
+  },
+  {
+   "id": "exynos-1330",
+   "vendor": "Samsung",
+   "name": "Exynos 1330",
+   "soc_models": [
+    "S5E8535"
+   ],
+   "process_nm": 5,
+   "cores": [
+    {
+     "count": 2,
+     "ghz": null,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": null,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G68 MP2",
+   "year": 2023,
+   "sources": [
+    "https://semiconductor.samsung.com/processor/mobile-processor/exynos-1330/"
+   ],
+   "checked": "2026-12-25",
+   "note": "Samsung does not list clocks: no score until confirmed."
+  },
+  {
+   "id": "exynos-1380",
+   "vendor": "Samsung",
+   "name": "Exynos 1380",
+   "soc_models": [
+    "S5E8835"
+   ],
+   "process_nm": null,
+   "cores": [
+    {
+     "count": 4,
+     "ghz": 2.4,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Arm Mali-G68 MP5",
+   "year": 2023,
+   "sources": [
+    "https://semiconductor.samsung.com/processor/mobile-processor/exynos-1380/",
+    "https://en.wikipedia.org/wiki/Exynos"
+   ],
+   "checked": "2026-12-25",
+   "note": "Core types from Samsung; clocks from Wikipedia."
+  },
+  {
+   "id": "exynos-1480",
+   "vendor": "Samsung",
+   "name": "Exynos 1480",
+   "soc_models": [
+    "S5E8845"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 4,
+     "ghz": 2.75,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 2.0,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Samsung Xclipse 530",
+   "year": 2024,
+   "sources": [
+    "https://semiconductor.samsung.com/processor/mobile-processor/exynos-1480/",
+    "https://en.wikipedia.org/wiki/Exynos"
+   ],
+   "checked": "2026-12-25",
+   "note": "A78 clock from Samsung; A55 clock from Wikipedia."
+  },
+  {
+   "id": "exynos-2400",
+   "vendor": "Samsung",
+   "name": "Exynos 2400",
+   "soc_models": [
+    "S5E9945"
+   ],
+   "process_nm": 4,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.2,
+     "cls": "prime"
+    },
+    {
+     "count": 2,
+     "ghz": 2.9,
+     "cls": "perf"
+    },
+    {
+     "count": 3,
+     "ghz": 2.6,
+     "cls": "perf"
+    },
+    {
+     "count": 4,
+     "ghz": 1.95,
+     "cls": "eff"
+    }
+   ],
+   "gpu": "Samsung Xclipse 940",
+   "year": 2024,
+   "sources": [
+    "https://semiconductor.samsung.com/processor/mobile-processor/exynos-2400/",
+    "https://en.wikipedia.org/wiki/Exynos"
+   ],
+   "checked": "2026-12-25",
+   "note": "Deca-core per Samsung; clocks from Wikipedia (Exynos 2400e: 3.1 GHz prime)."
+  },
+  {
+   "id": "exynos-2600",
+   "vendor": "Samsung",
+   "name": "Exynos 2600",
+   "soc_models": [
+    "S5E9965"
+   ],
+   "process_nm": 2,
+   "cores": [
+    {
+     "count": 1,
+     "ghz": 3.8,
+     "cls": "prime"
+    },
+    {
+     "count": 3,
+     "ghz": 3.25,
+     "cls": "perf"
+    },
+    {
+     "count": 6,
+     "ghz": 2.75,
+     "cls": "perf"
+    }
+   ],
+   "gpu": "Samsung Xclipse 960",
+   "year": 2026,
+   "sources": [
+    "https://semiconductor.samsung.com/processor/mobile-processor/exynos-2600/",
+    "https://en.wikipedia.org/wiki/Exynos"
+   ],
+   "checked": "2026-12-25",
+   "note": "Deca-core per Samsung; clocks from Wikipedia."
+  }
+ ],
+ "devices": []
+}

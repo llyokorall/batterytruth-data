@@ -15,7 +15,7 @@ import json, glob, os, re, sys, time, datetime, urllib.request, urllib.parse
 d = sys.argv[1] if len(sys.argv) > 1 else "."
 today = datetime.date.today()
 SKIP = {"index.json", "candidates.json", "images.json"}
-MAX_NEW = 30  # số máy tự thêm tối đa mỗi lần chạy
+MAX_NEW = int(os.environ.get("MAX_NEW", "30"))  # số máy tự thêm tối đa mỗi lần chạy (chạy tay lần đầu: MAX_NEW=500)
 files = [f for f in sorted(glob.glob(os.path.join(d, "*.json"))) if os.path.basename(f) not in SKIP]
 parts = {f: json.load(open(f, encoding="utf8")) for f in files}
 changed = False
@@ -40,8 +40,8 @@ def have(t):
     n = norm(t)
     return any(n == k or (len(n) > 6 and (n in k or k in n)) for k in known)
 cands = []
-cats = [f"Category:Mobile phones introduced in {y}" for y in (today.year - 1, today.year, today.year + 1)] + \
-       [f"Category:Tablet computers introduced in {y}" for y in (today.year - 1, today.year, today.year + 1)]
+cats = [f"Category:Mobile phones introduced in {y}" for y in range(today.year - 3, today.year + 2)] + \
+       [f"Category:Tablet computers introduced in {y}" for y in range(today.year - 3, today.year + 2)]  # máy 3 năm gần đây vẫn còn nhiều người dùng
 for cat in cats:
     try:
         u = "https://en.wikipedia.org/w/api.php?action=query&list=categorymembers&cmlimit=500&format=json&cmtitle=" + urllib.parse.quote(cat)
@@ -69,24 +69,34 @@ def wiki(params):
     raise RuntimeError("429")
 chip_list = sorted({c["id"]: c for j in parts.values() for c in j.get("chips", [])}.values(), key=lambda c: -len(c["name"]))
 def find_chip(text):
+    """Chip duy nhất nhắc tới trong ô SoC. Bài viết chung cả dòng máy (A05 + A05s, K70 + K70E...) nhắc nhiều chip -> không đoán, trả None."""
     n = norm(re.sub(r"\[\[|\]\]|\{\{[^}]*\}\}", " ", text))
-    for c in chip_list:
-        if norm(c["name"]) in n: return c["id"]
-    return None
+    found = []
+    for c in chip_list:  # tên dài trước: "Snapdragon 8 Gen 2" không bị tính thêm khi đã khớp "... 8 Gen 2 for Galaxy"
+        k = norm(c["name"])
+        if k in n:
+            found.append(c["id"]); n = n.replace(k, "|")
+    return found[0] if len(found) == 1 else None
 def field(wt, *names):
     for nm in names:
         m = re.search(r"\|\s*" + nm + r"\s*=\s*(.*?)(?=\n\s*\||\n\}\})", wt, re.S | re.I)
         if m: return m.group(1)
     return ""
 af = os.path.join(d, "auto.json")
-auto = json.load(open(af, encoding="utf8")) if os.path.exists(af) else {"schema": 1, "chips": [], "devices": []}
+# dùng CHUNG đối tượng với parts: bước 4 ghi lại mọi file trong parts, nếu nạp riêng thì máy vừa thêm bị ghi đè mất (lỗi cũ)
+auto = next((j for f, j in parts.items() if os.path.normpath(f) == os.path.normpath(af)), None)
+if auto is None:
+    auto = json.load(open(af, encoding="utf8")) if os.path.exists(af) else {"schema": 1, "chips": [], "devices": []}
+    parts[af] = auto
 added = 0; fetched = 0
 for cand in list(cands):
-    if added >= MAX_NEW or fetched >= 60: break
+    if added >= MAX_NEW or fetched >= max(60, MAX_NEW * 3): break
     fetched += 1
     try:
-        wt = wiki({"action": "parse", "page": cand["title"], "prop": "wikitext", "section": 0, "redirects": 1})["parse"]["wikitext"]["*"]
+        pr = wiki({"action": "parse", "page": cand["title"], "prop": "wikitext", "section": 0, "redirects": 1})["parse"]
+        wt = pr["wikitext"]["*"]
     except Exception: continue
+    if norm(pr.get("title", cand["title"])) != norm(cand["title"]): continue  # chuyển hướng sang bài chung cả dòng -> thông số không chắc của máy này
     chip = find_chip(field(wt, "soc", "chipset", "cpu"))
     bm = re.search(r"([\d][\d,\. ]{2,6})\s*(?:mAh|&nbsp;mAh)", field(wt, "battery"))
     mem = field(wt, "memory", "ram")

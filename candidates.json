@@ -3,6 +3,671 @@
  "updated": "2026-12-25",
  "items": [
   {
+   "title": "Fairphone 5",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Fairphone_5"
+  },
+  {
+   "title": "Huawei Mate 60",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Huawei_Mate_60"
+  },
+  {
+   "title": "Huawei Mate 60 Pro",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Huawei_Mate_60_Pro"
+  },
+  {
+   "title": "Huawei Mate 60 Pro+",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Huawei_Mate_60_Pro%2B"
+  },
+  {
+   "title": "Huawei Mate 60 RS",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Huawei_Mate_60_RS"
+  },
+  {
+   "title": "Huawei Mate X5",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Huawei_Mate_X5"
+  },
+  {
+   "title": "Huawei Nova Y62",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Huawei_Nova_Y62"
+  },
+  {
+   "title": "Huawei Nova Y62 Plus",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Huawei_Nova_Y62_Plus"
+  },
+  {
+   "title": "IPhone 15 Plus",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/IPhone_15_Plus"
+  },
+  {
+   "title": "IPhone 15 Pro Max",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/IPhone_15_Pro_Max"
+  },
+  {
+   "title": "Itel S23",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Itel_S23"
+  },
+  {
+   "title": "Itel S23+",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Itel_S23%2B"
+  },
+  {
+   "title": "Meizu 20 Infinity",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Meizu_20_Infinity"
+  },
+  {
+   "title": "Minimal Phone",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Minimal_Phone"
+  },
+  {
+   "title": "Moto E13",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Moto_E13"
+  },
+  {
+   "title": "Moto G54 5G",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Moto_G54_5G"
+  },
+  {
+   "title": "Nokia 110 (2023)",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Nokia_110_%282023%29"
+  },
+  {
+   "title": "Nokia 130 (2023)",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Nokia_130_%282023%29"
+  },
+  {
+   "title": "Nokia C02",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Nokia_C02"
+  },
+  {
+   "title": "Nokia C12",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Nokia_C12"
+  },
+  {
+   "title": "Nokia C12 Plus",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Nokia_C12_Plus"
+  },
+  {
+   "title": "Nokia C12 Pro",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Nokia_C12_Pro"
+  },
+  {
+   "title": "Nokia C22",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Nokia_C22"
+  },
+  {
+   "title": "Nokia C32",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Nokia_C32"
+  },
+  {
+   "title": "OnePlus Nord CE 3 5G",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/OnePlus_Nord_CE_3_5G"
+  },
+  {
+   "title": "OnePlus Nord CE 3 Lite 5G",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/OnePlus_Nord_CE_3_Lite_5G"
+  },
+  {
+   "title": "OnePlus Nord N30 5G",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/OnePlus_Nord_N30_5G"
+  },
+  {
+   "title": "Oppo A38",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Oppo_A38"
+  },
+  {
+   "title": "Oppo A78 5G",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Oppo_A78_5G"
+  },
+  {
+   "title": "Oppo Find X6",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Oppo_Find_X6"
+  },
+  {
+   "title": "Oppo Find X6 Pro",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Oppo_Find_X6_Pro"
+  },
+  {
+   "title": "Pixel 8",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Pixel_8"
+  },
+  {
+   "title": "Pixel Fold",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Pixel_Fold"
+  },
+  {
+   "title": "Poco C50",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Poco_C50"
+  },
+  {
+   "title": "Poco C51",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Poco_C51"
+  },
+  {
+   "title": "Poco F5",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Poco_F5"
+  },
+  {
+   "title": "Poco F5 Pro",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Poco_F5_Pro"
+  },
+  {
+   "title": "Poco X5",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Poco_X5"
+  },
+  {
+   "title": "Poco X5 Pro",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Poco_X5_Pro"
+  },
+  {
+   "title": "POCO X6 Pro",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/POCO_X6_Pro"
+  },
+  {
+   "title": "Redmi 12",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Redmi_12"
+  },
+  {
+   "title": "Redmi 12R",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Redmi_12R"
+  },
+  {
+   "title": "Redmi 13C",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Redmi_13C"
+  },
+  {
+   "title": "Redmi A2",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Redmi_A2"
+  },
+  {
+   "title": "Redmi K70",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Redmi_K70"
+  },
+  {
+   "title": "Redmi K70 Pro",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Redmi_K70_Pro"
+  },
+  {
+   "title": "Redmi K70E",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Redmi_K70E"
+  },
+  {
+   "title": "Redmi Note 12",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Redmi_Note_12"
+  },
+  {
+   "title": "Redmi Note 12 Pro",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Redmi_Note_12_Pro"
+  },
+  {
+   "title": "Redmi Note 12 Turbo",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Redmi_Note_12_Turbo"
+  },
+  {
+   "title": "Redmi Note 12R",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Redmi_Note_12R"
+  },
+  {
+   "title": "Redmi Note 12R Pro",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Redmi_Note_12R_Pro"
+  },
+  {
+   "title": "Redmi Note 12S",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Redmi_Note_12S"
+  },
+  {
+   "title": "Redmi Note 12T Pro",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Redmi_Note_12T_Pro"
+  },
+  {
+   "title": "ROG Phone 7",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/ROG_Phone_7"
+  },
+  {
+   "title": "ROG Phone 7 Ultimate",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/ROG_Phone_7_Ultimate"
+  },
+  {
+   "title": "Samsung Galaxy A05",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A05"
+  },
+  {
+   "title": "Samsung Galaxy A05s",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A05s"
+  },
+  {
+   "title": "Samsung Galaxy A14",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A14"
+  },
+  {
+   "title": "Samsung Galaxy A14 5G",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A14_5G"
+  },
+  {
+   "title": "Samsung Galaxy A15",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A15"
+  },
+  {
+   "title": "Samsung Galaxy A24",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A24"
+  },
+  {
+   "title": "Samsung Galaxy A26 5G",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A26_5G"
+  },
+  {
+   "title": "Samsung Galaxy A34 5G",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A34_5G"
+  },
+  {
+   "title": "Samsung Galaxy A54 5G",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A54_5G"
+  },
+  {
+   "title": "Samsung Galaxy F04",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_F04"
+  },
+  {
+   "title": "Samsung Galaxy F54 5G",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_F54_5G"
+  },
+  {
+   "title": "Samsung Galaxy S23",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S23"
+  },
+  {
+   "title": "Samsung Galaxy S23 FE",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S23_FE"
+  },
+  {
+   "title": "Samsung Galaxy S23 Ultra",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S23_Ultra"
+  },
+  {
+   "title": "Samsung Galaxy S23+",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_S23%2B"
+  },
+  {
+   "title": "Samsung Galaxy Z Fold 5",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Fold_5"
+  },
+  {
+   "title": "Sony Xperia 1 V",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Sony_Xperia_1_V"
+  },
+  {
+   "title": "Sony Xperia 5 V",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Sony_Xperia_5_V"
+  },
+  {
+   "title": "Sony Xperia 10 V",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Sony_Xperia_10_V"
+  },
+  {
+   "title": "Tecno Camon 20",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Tecno_Camon_20"
+  },
+  {
+   "title": "Tecno Spark 10",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Tecno_Spark_10"
+  },
+  {
+   "title": "Tecno Spark 20",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Tecno_Spark_20"
+  },
+  {
+   "title": "Vivo Y56",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Vivo_Y56"
+  },
+  {
+   "title": "Xiaomi 13 Lite",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Xiaomi_13_Lite"
+  },
+  {
+   "title": "Xiaomi 13 Ultra",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Xiaomi_13_Ultra"
+  },
+  {
+   "title": "Xiaomi 14",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Xiaomi_14"
+  },
+  {
+   "title": "Xiaomi 14 Pro",
+   "category": "Mobile phones introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Xiaomi_14_Pro"
+  },
+  {
+   "title": "HMD Aura",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/HMD_Aura"
+  },
+  {
+   "title": "HMD Barbie Phone",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/HMD_Barbie_Phone"
+  },
+  {
+   "title": "HMD Pulse",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/HMD_Pulse"
+  },
+  {
+   "title": "HMD Pulse Pro",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/HMD_Pulse_Pro"
+  },
+  {
+   "title": "HMD Pulse+",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/HMD_Pulse%2B"
+  },
+  {
+   "title": "Huawei Mate 70",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Huawei_Mate_70"
+  },
+  {
+   "title": "Huawei Mate X6",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Huawei_Mate_X6"
+  },
+  {
+   "title": "Huawei Mate XT",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Huawei_Mate_XT"
+  },
+  {
+   "title": "Huawei Pura 70",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Huawei_Pura_70"
+  },
+  {
+   "title": "Huawei Pura 70 Pro",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Huawei_Pura_70_Pro"
+  },
+  {
+   "title": "Huawei Pura 70 Pro+",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Huawei_Pura_70_Pro%2B"
+  },
+  {
+   "title": "IPhone 16 Plus",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/IPhone_16_Plus"
+  },
+  {
+   "title": "IQOO Neo10",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/IQOO_Neo10"
+  },
+  {
+   "title": "Itel A50",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Itel_A50"
+  },
+  {
+   "title": "Itel it2165",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Itel_it2165"
+  },
+  {
+   "title": "Itel P65",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Itel_P65"
+  },
+  {
+   "title": "Light Phone III",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Light_Phone_III"
+  },
+  {
+   "title": "Moto E14",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Moto_E14"
+  },
+  {
+   "title": "Motorola Edge 50 series",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Motorola_Edge_50_series"
+  },
+  {
+   "title": "Nokia 225 4G (2024)",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Nokia_225_4G_%282024%29"
+  },
+  {
+   "title": "Nokia 235 4G",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Nokia_235_4G"
+  },
+  {
+   "title": "Nokia 3210 (2024)",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Nokia_3210_%282024%29"
+  },
+  {
+   "title": "Oppo K12",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Oppo_K12"
+  },
+  {
+   "title": "Pixel 9",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Pixel_9"
+  },
+  {
+   "title": "Pixel 9 Pro XL",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Pixel_9_Pro_XL"
+  },
+  {
+   "title": "Realme GT Neo6 SE",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Realme_GT_Neo6_SE"
+  },
+  {
+   "title": "Realme Note 50",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Realme_Note_50"
+  },
+  {
+   "title": "Realme Note 60",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Realme_Note_60"
+  },
+  {
+   "title": "Redmi 13",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Redmi_13"
+  },
+  {
+   "title": "Redmi K70 Ultra",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Redmi_K70_Ultra"
+  },
+  {
+   "title": "Redmi Note 13",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Redmi_Note_13"
+  },
+  {
+   "title": "ROG Phone 9",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/ROG_Phone_9"
+  },
+  {
+   "title": "Samsung Galaxy A06",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A06"
+  },
+  {
+   "title": "Samsung Galaxy A16",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A16"
+  },
+  {
+   "title": "Samsung Galaxy A55 5G",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A55_5G"
+  },
+  {
+   "title": "Samsung Galaxy F05",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_F05"
+  },
+  {
+   "title": "Samsung Galaxy F14",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_F14"
+  },
+  {
+   "title": "Samsung Galaxy F15 5G",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_F15_5G"
+  },
+  {
+   "title": "Samsung Galaxy M05",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_M05"
+  },
+  {
+   "title": "Samsung Galaxy M35 5G",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_M35_5G"
+  },
+  {
+   "title": "Samsung Galaxy M55 5G",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_M55_5G"
+  },
+  {
+   "title": "Samsung Galaxy Xcover 7",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Xcover_7"
+  },
+  {
+   "title": "Sony Xperia 1 VI",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Sony_Xperia_1_VI"
+  },
+  {
+   "title": "Sony Xperia 10 VI",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Sony_Xperia_10_VI"
+  },
+  {
+   "title": "Tecno Camon 30",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Tecno_Camon_30"
+  },
+  {
+   "title": "Tecno Pova 6 Pro",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Tecno_Pova_6_Pro"
+  },
+  {
+   "title": "Xiaomi 14 Ultra",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Xiaomi_14_Ultra"
+  },
+  {
+   "title": "Xiaomi 14T",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Xiaomi_14T"
+  },
+  {
+   "title": "Xiaomi 14T Pro",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Xiaomi_14T_Pro"
+  },
+  {
+   "title": "Xiaomi 15 Pro",
+   "category": "Mobile phones introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Xiaomi_15_Pro"
+  },
+  {
    "title": "Alcatel A62",
    "category": "Mobile phones introduced in 2025",
    "url": "https://en.wikipedia.org/wiki/Alcatel_A62"
@@ -68,24 +733,9 @@
    "url": "https://en.wikipedia.org/wiki/Moto_G_%282026%29"
   },
   {
-   "title": "Moto G06",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Moto_G06"
-  },
-  {
-   "title": "Motorola Edge 60 Pro",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Motorola_Edge_60_Pro"
-  },
-  {
    "title": "Motorola Edge 60 series",
    "category": "Mobile phones introduced in 2025",
    "url": "https://en.wikipedia.org/wiki/Motorola_Edge_60_series"
-  },
-  {
-   "title": "Oppo A5 (2025)",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Oppo_A5_%282025%29"
   },
   {
    "title": "Oppo Reno14",
@@ -163,44 +813,14 @@
    "url": "https://en.wikipedia.org/wiki/Sony_Xperia_10_VII"
   },
   {
-   "title": "Tecno Spark 40",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Tecno_Spark_40"
-  },
-  {
-   "title": "Tecno Spark 40C",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Tecno_Spark_40C"
-  },
-  {
-   "title": "Vivo V50",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Vivo_V50"
-  },
-  {
    "title": "Vivo X300 Pro",
    "category": "Mobile phones introduced in 2025",
    "url": "https://en.wikipedia.org/wiki/Vivo_X300_Pro"
   },
   {
-   "title": "Vivo Y29",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Vivo_Y29"
-  },
-  {
    "title": "Vivo Y300",
    "category": "Mobile phones introduced in 2025",
    "url": "https://en.wikipedia.org/wiki/Vivo_Y300"
-  },
-  {
-   "title": "Vivo Y400",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Vivo_Y400"
-  },
-  {
-   "title": "Zinwa Q25",
-   "category": "Mobile phones introduced in 2025",
-   "url": "https://en.wikipedia.org/wiki/Zinwa_Q25"
   },
   {
    "title": "Clicks Communicator",
@@ -233,9 +853,19 @@
    "url": "https://en.wikipedia.org/wiki/Itel_A100_Pro"
   },
   {
+   "title": "Leica Leitzphone powered by Xiaomi",
+   "category": "Mobile phones introduced in 2026",
+   "url": "https://en.wikipedia.org/wiki/Leica_Leitzphone_powered_by_Xiaomi"
+  },
+  {
    "title": "Moto G (2026)",
    "category": "Mobile phones introduced in 2026",
    "url": "https://en.wikipedia.org/wiki/Moto_G_%282026%29"
+  },
+  {
+   "title": "Motorola Signature 27",
+   "category": "Mobile phones introduced in 2026",
+   "url": "https://en.wikipedia.org/wiki/Motorola_Signature_27"
   },
   {
    "title": "Nokia 110 Power",
@@ -253,11 +883,6 @@
    "url": "https://en.wikipedia.org/wiki/Nothing_Phone_4b"
   },
   {
-   "title": "Oppo Reno15",
-   "category": "Mobile phones introduced in 2026",
-   "url": "https://en.wikipedia.org/wiki/Oppo_Reno15"
-  },
-  {
    "title": "Pixel 11 Pro XL",
    "category": "Mobile phones introduced in 2026",
    "url": "https://en.wikipedia.org/wiki/Pixel_11_Pro_XL"
@@ -268,19 +893,9 @@
    "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A08"
   },
   {
-   "title": "Samsung Galaxy A18",
-   "category": "Mobile phones introduced in 2026",
-   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A18"
-  },
-  {
    "title": "Samsung Galaxy A27 5G",
    "category": "Mobile phones introduced in 2026",
    "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A27_5G"
-  },
-  {
-   "title": "Samsung Galaxy A37 5G",
-   "category": "Mobile phones introduced in 2026",
-   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A37_5G"
   },
   {
    "title": "Samsung Galaxy A57 5G",
@@ -298,16 +913,6 @@
    "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Flip_8"
   },
   {
-   "title": "Samsung Galaxy Z Fold 8",
-   "category": "Mobile phones introduced in 2026",
-   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Fold_8"
-  },
-  {
-   "title": "Samsung Galaxy Z Fold 8 Ultra",
-   "category": "Mobile phones introduced in 2026",
-   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Z_Fold_8_Ultra"
-  },
-  {
    "title": "Sidephone",
    "category": "Mobile phones introduced in 2026",
    "url": "https://en.wikipedia.org/wiki/Sidephone"
@@ -323,11 +928,6 @@
    "url": "https://en.wikipedia.org/wiki/Sony_Xperia_10_VIII"
   },
   {
-   "title": "Tecno Camon 50",
-   "category": "Mobile phones introduced in 2026",
-   "url": "https://en.wikipedia.org/wiki/Tecno_Camon_50"
-  },
-  {
    "title": "Vivo X300 Ultra",
    "category": "Mobile phones introduced in 2026",
    "url": "https://en.wikipedia.org/wiki/Vivo_X300_Ultra"
@@ -341,6 +941,81 @@
    "title": "Xiaomi 18 Fold",
    "category": "Mobile phones introduced in 2026",
    "url": "https://en.wikipedia.org/wiki/Xiaomi_18_Fold"
+  },
+  {
+   "title": "Razer Edge",
+   "category": "Tablet computers introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Razer_Edge"
+  },
+  {
+   "title": "Samsung Galaxy Tab A9",
+   "category": "Tablet computers introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_A9"
+  },
+  {
+   "title": "Samsung Galaxy Tab A9+",
+   "category": "Tablet computers introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_A9%2B"
+  },
+  {
+   "title": "Samsung Galaxy Tab S9",
+   "category": "Tablet computers introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S9"
+  },
+  {
+   "title": "Samsung Galaxy Tab S9 FE",
+   "category": "Tablet computers introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S9_FE"
+  },
+  {
+   "title": "Surface Go 4",
+   "category": "Tablet computers introduced in 2023",
+   "url": "https://en.wikipedia.org/wiki/Surface_Go_4"
+  },
+  {
+   "title": "IPad Air (M2)",
+   "category": "Tablet computers introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/IPad_Air_%28M2%29"
+  },
+  {
+   "title": "IPad Mini (A17 Pro)",
+   "category": "Tablet computers introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/IPad_Mini_%28A17_Pro%29"
+  },
+  {
+   "title": "IPad Pro (M4)",
+   "category": "Tablet computers introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/IPad_Pro_%28M4%29"
+  },
+  {
+   "title": "Onyx Boox Go Color 7",
+   "category": "Tablet computers introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Onyx_Boox_Go_Color_7"
+  },
+  {
+   "title": "Redmi Pad Pro",
+   "category": "Tablet computers introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Redmi_Pad_Pro"
+  },
+  {
+   "title": "Samsung Galaxy Tab S10",
+   "category": "Tablet computers introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S10"
+  },
+  {
+   "title": "Samsung Galaxy Tab S10 Ultra",
+   "category": "Tablet computers introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S10_Ultra"
+  },
+  {
+   "title": "Samsung Galaxy Tab S10+",
+   "category": "Tablet computers introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S10%2B"
+  },
+  {
+   "title": "Surface Pro 11th Edition",
+   "category": "Tablet computers introduced in 2024",
+   "url": "https://en.wikipedia.org/wiki/Surface_Pro_11th_Edition"
   },
   {
    "title": "IPad (11th generation)",
@@ -376,11 +1051,6 @@
    "title": "IPad Mini (A20 Pro)",
    "category": "Tablet computers introduced in 2026",
    "url": "https://en.wikipedia.org/wiki/IPad_Mini_%28A20_Pro%29"
-  },
-  {
-   "title": "Samsung Galaxy Tab S12",
-   "category": "Tablet computers introduced in 2026",
-   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_Tab_S12"
   }
  ]
 }
