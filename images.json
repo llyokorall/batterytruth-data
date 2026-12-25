@@ -142,12 +142,19 @@
    "author": "HundenvonPenang",
    "page": "https://commons.wikimedia.org/wiki/File:Oppo_Find_X7_Ultra.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:Oppo_Find_X7_Ultra.jpg"
+  },
+  "auto-xiaomi-15t-pro": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Xiaomi_15T_Pro_frame.jpg/500px-Xiaomi_15T_Pro_frame.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "Maksdroider",
+   "page": "https://commons.wikimedia.org/wiki/File:Xiaomi_15T_Pro_frame.jpg",
+   "file": "https://commons.wikimedia.org/wiki/File:Xiaomi_15T_Pro_frame.jpg"
   }
  },
  "none": {
   "apple-iphone-15-pro": "ali:2026-12",
   "apple-iphone-16": "ali:2026-12",
-  "apple-iphone-16-pro-max": "c:2026-12",
+  "apple-iphone-16-pro-max": "ali:2026-12",
   "apple-iphone-17-pro": "c:2026-12",
   "apple-ipad-pro-11-m4": "c:2026-12",
   "google-pixel-8-pro": "c:2026-12",
@@ -159,7 +166,6 @@
   "google-pixel-tablet": "c:2026-12",
   "auto-iphone-17-pro-max": "ali:2026-12",
   "auto-samsung-galaxy-z-trifold": "ali:2026-12",
-  "auto-xiaomi-15t-pro": "ali:2026-12",
   "auto-infinix-note-60": "ali:2026-12",
   "auto-iphone-18-pro-max": "ali:2026-12",
   "xiaomi-15-ultra": "c:2026-12",
