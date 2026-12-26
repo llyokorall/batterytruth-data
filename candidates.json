@@ -1,6 +1,6 @@
 {
  "note": "Máy mới thấy trên Wikipedia nhưng chưa có trong danh sách.",
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "items": [
   {
    "title": "Fairphone 5",
@@ -126,11 +126,6 @@
    "title": "OnePlus Nord CE 3 5G",
    "category": "Mobile phones introduced in 2023",
    "url": "https://en.wikipedia.org/wiki/OnePlus_Nord_CE_3_5G"
-  },
-  {
-   "title": "OnePlus Nord CE 3 Lite 5G",
-   "category": "Mobile phones introduced in 2023",
-   "url": "https://en.wikipedia.org/wiki/OnePlus_Nord_CE_3_Lite_5G"
   },
   {
    "title": "OnePlus Nord N30 5G",
@@ -321,11 +316,6 @@
    "title": "Samsung Galaxy A34 5G",
    "category": "Mobile phones introduced in 2023",
    "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A34_5G"
-  },
-  {
-   "title": "Samsung Galaxy A54 5G",
-   "category": "Mobile phones introduced in 2023",
-   "url": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A54_5G"
   },
   {
    "title": "Samsung Galaxy F04",

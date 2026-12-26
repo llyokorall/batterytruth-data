@@ -1890,6 +1890,59 @@
    ],
    "checked": "2026-12-25",
    "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-oneplus-nord-ce-3-lite-5g",
+   "name": "OnePlus Nord CE 3 Lite 5G",
+   "brand": "OnePlus",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-695",
+   "ram_gb": [
+    8,
+    12
+   ],
+   "battery_mah": 5000,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-04-04",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/OnePlus_Nord_CE_3_Lite_5G"
+   ],
+   "checked": "2026-12-26",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-samsung-galaxy-a54-5g",
+   "name": "Samsung Galaxy A54 5G",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "exynos-1380",
+   "ram_gb": [],
+   "battery_mah": 5000,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-03-24",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samsung_Galaxy_A54_5G"
+   ],
+   "checked": "2026-12-26",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
   }
  ]
 }
