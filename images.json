@@ -436,6 +436,13 @@
    "author": "Hajoon0102",
    "page": "https://en.wikipedia.org/wiki/Samsung_Galaxy_A54_5G",
    "file": "https://commons.wikimedia.org/wiki/File:Back_of_the_Samsung_Galaxy_A54_5G.jpg"
+  },
+  "auto-vivo-x-flip": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/VIVO_X_Flip%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg/960px-VIVO_X_Flip%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "author": "メイド理世",
+   "page": "https://commons.wikimedia.org/wiki/File:VIVO_X_Flip%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg",
+   "file": "https://commons.wikimedia.org/wiki/File:VIVO_X_Flip%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg"
   }
  },
  "none": {
@@ -479,7 +486,6 @@
   "auto-oneplus-nord-3-5g": "ali:2026-12",
   "auto-samsung-galaxy-m34-5g": "ali:2026-12",
   "auto-samsung-galaxy-m54-5g": "ali:2026-12",
-  "auto-vivo-x-flip": "ali:2026-12",
   "auto-xiaomi-civi-3": "ali:2026-12",
   "auto-xiaomi-mix-fold-3": "ali:2026-12",
   "auto-infinix-gt-20-pro": "ali:2026-12",
@@ -489,7 +495,7 @@
   "auto-oneplus-nord-ce4-lite": "ali:2026-12",
   "auto-poco-m6-pro": "ali:2026-12",
   "auto-redmi-a3": "ali:2026-12",
-  "auto-rog-phone-8": "c:2026-12",
+  "auto-rog-phone-8": "ali:2026-12",
   "auto-tecno-spark-40c": "c:2026-12",
   "auto-vivo-v50": "c:2026-12",
   "auto-vivo-y29": "c:2026-12",
@@ -502,7 +508,10 @@
   "auto-samsung-galaxy-tab-s12": "c:2026-12",
   "samsung-galaxy-s25": "ali:2026-12",
   "apple-iphone-16": "c:2026-12",
-  "auto-oneplus-nord-ce-3-lite-5g": "c:2026-12"
+  "auto-oneplus-nord-ce-3-lite-5g": "c:2026-12",
+  "auto-pixel-fold": "c:2026-12",
+  "auto-redmi-a2": "c:2026-12",
+  "auto-rog-phone-7": "c:2026-12"
  },
  "deny": [
   "https://commons.wikimedia.org/wiki/File:Galaxy_S25_Black_(front).png",

@@ -1943,6 +1943,85 @@
    ],
    "checked": "2026-12-26",
    "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-pixel-fold",
+   "name": "Pixel Fold",
+   "brand": "Pixel",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "google-tensor-g2",
+   "ram_gb": [],
+   "battery_mah": 4821,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-06-28",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pixel_Fold"
+   ],
+   "checked": "2026-12-27",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-redmi-a2",
+   "name": "Redmi A2",
+   "brand": "Redmi",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "helio-g36",
+   "ram_gb": [
+    2,
+    3,
+    4
+   ],
+   "battery_mah": 5000,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Redmi_A2"
+   ],
+   "checked": "2026-12-27",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-rog-phone-7",
+   "name": "ROG Phone 7",
+   "brand": "ROG",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-gen-2",
+   "ram_gb": [],
+   "battery_mah": 6000,
+   "year": 2023,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2023-04-13",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/ROG_Phone_7"
+   ],
+   "checked": "2026-12-27",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
   }
  ]
 }

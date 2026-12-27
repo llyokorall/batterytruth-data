@@ -1,6 +1,6 @@
 {
  "note": "Máy mới thấy trên Wikipedia nhưng chưa có trong danh sách.",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "items": [
   {
    "title": "Fairphone 5",
@@ -158,11 +158,6 @@
    "url": "https://en.wikipedia.org/wiki/Pixel_8"
   },
   {
-   "title": "Pixel Fold",
-   "category": "Mobile phones introduced in 2023",
-   "url": "https://en.wikipedia.org/wiki/Pixel_Fold"
-  },
-  {
    "title": "Poco C50",
    "category": "Mobile phones introduced in 2023",
    "url": "https://en.wikipedia.org/wiki/Poco_C50"
@@ -213,11 +208,6 @@
    "url": "https://en.wikipedia.org/wiki/Redmi_13C"
   },
   {
-   "title": "Redmi A2",
-   "category": "Mobile phones introduced in 2023",
-   "url": "https://en.wikipedia.org/wiki/Redmi_A2"
-  },
-  {
    "title": "Redmi K70",
    "category": "Mobile phones introduced in 2023",
    "url": "https://en.wikipedia.org/wiki/Redmi_K70"
@@ -266,16 +256,6 @@
    "title": "Redmi Note 12T Pro",
    "category": "Mobile phones introduced in 2023",
    "url": "https://en.wikipedia.org/wiki/Redmi_Note_12T_Pro"
-  },
-  {
-   "title": "ROG Phone 7",
-   "category": "Mobile phones introduced in 2023",
-   "url": "https://en.wikipedia.org/wiki/ROG_Phone_7"
-  },
-  {
-   "title": "ROG Phone 7 Ultimate",
-   "category": "Mobile phones introduced in 2023",
-   "url": "https://en.wikipedia.org/wiki/ROG_Phone_7_Ultimate"
   },
   {
    "title": "Samsung Galaxy A05",
