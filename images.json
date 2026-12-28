@@ -443,6 +443,13 @@
    "author": "メイド理世",
    "page": "https://commons.wikimedia.org/wiki/File:VIVO_X_Flip%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg",
    "file": "https://commons.wikimedia.org/wiki/File:VIVO_X_Flip%EF%BC%882024%E5%B9%B42%E6%9C%8820%E6%97%A5%EF%BC%89.jpg"
+  },
+  "samsung-galaxy-s25": {
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/20250124_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_s25.jpg/960px-20250124_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_s25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC0",
+   "author": "Striker9498",
+   "page": "https://commons.wikimedia.org/wiki/File:20250124_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_s25.jpg",
+   "file": "https://commons.wikimedia.org/wiki/File:20250124_%EC%82%BC%EC%84%B1_%EA%B0%A4%EB%9F%AD%EC%8B%9C_s25.jpg"
   }
  },
  "none": {
@@ -496,7 +503,7 @@
   "auto-poco-m6-pro": "ali:2026-12",
   "auto-redmi-a3": "ali:2026-12",
   "auto-rog-phone-8": "ali:2026-12",
-  "auto-tecno-spark-40c": "c:2026-12",
+  "auto-tecno-spark-40c": "ali:2026-12",
   "auto-vivo-v50": "c:2026-12",
   "auto-vivo-y29": "c:2026-12",
   "auto-vivo-y400": "c:2026-12",
@@ -506,12 +513,12 @@
   "auto-oneplus-pad-2": "c:2026-12",
   "auto-oppo-pad-neo": "c:2026-12",
   "auto-samsung-galaxy-tab-s12": "c:2026-12",
-  "samsung-galaxy-s25": "ali:2026-12",
   "apple-iphone-16": "c:2026-12",
   "auto-oneplus-nord-ce-3-lite-5g": "c:2026-12",
   "auto-pixel-fold": "c:2026-12",
   "auto-redmi-a2": "c:2026-12",
-  "auto-rog-phone-7": "c:2026-12"
+  "auto-rog-phone-7": "c:2026-12",
+  "auto-iqoo-neo10": "c:2026-12"
  },
  "deny": [
   "https://commons.wikimedia.org/wiki/File:Galaxy_S25_Black_(front).png",
