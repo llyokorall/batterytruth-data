@@ -2050,6 +2050,86 @@
    ],
    "checked": "2026-12-28",
    "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-samsung-galaxy-a55-5g",
+   "name": "Samsung Galaxy A55 5G",
+   "brand": "Samsung",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "exynos-1480",
+   "ram_gb": [],
+   "battery_mah": 5000,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": "2024-03-15",
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Samsung_Galaxy_A55_5G"
+   ],
+   "checked": "2027-01-01",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-vivo-y300",
+   "name": "Vivo Y300",
+   "brand": "Vivo",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-4-gen-2",
+   "ram_gb": [
+    8
+   ],
+   "battery_mah": 5000,
+   "year": 2024,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Vivo_Y300"
+   ],
+   "checked": "2027-01-01",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
+  },
+  {
+   "id": "auto-motorola-signature-27",
+   "name": "Motorola Signature 27",
+   "brand": "Motorola",
+   "type": "phone",
+   "models": [],
+   "codename": null,
+   "chip": "snapdragon-8-elite-extreme-gen-6",
+   "ram_gb": [
+    12,
+    16
+   ],
+   "battery_mah": null,
+   "year": null,
+   "status": "released",
+   "auto": true,
+   "launch": {
+    "date": null,
+    "price_usd": null,
+    "price_note": "Imported automatically; price not collected",
+    "other": null
+   },
+   "sources": [
+    "https://en.wikipedia.org/wiki/Motorola_Signature_27"
+   ],
+   "checked": "2027-01-01",
+   "notes": "Imported automatically from the Wikipedia infobox. Not verified by a person."
   }
  ]
 }
